@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T12:44:09.002+09:00",
+  "generatedAt": "2026-12-07T16:01:25.240+09:00",
   "stocks": {
     "1332": {
       "quote": {
         "symbol": "1332.T",
         "longName": "Nissui Corporation",
         "currency": "JPY",
-        "price": 1105,
-        "previousClose": 1100,
-        "change": 5,
-        "changePercent": 0.45454545454545453,
-        "volume": 1468100,
-        "date": "2026-12-04"
+        "price": 1119,
+        "previousClose": 1105,
+        "change": 14,
+        "changePercent": 1.2669683257918551,
+        "volume": 1195700,
+        "date": "2026-12-07"
       }
     },
     "1605": {
@@ -19,12 +19,12 @@
         "symbol": "1605.T",
         "longName": "Inpex Corporation",
         "currency": "JPY",
-        "price": 3460,
-        "previousClose": 3502,
-        "change": -42,
-        "changePercent": -1.1993146773272416,
-        "volume": 3973800,
-        "date": "2026-12-04"
+        "price": 3447,
+        "previousClose": 3460,
+        "change": -13,
+        "changePercent": -0.37572254335260113,
+        "volume": 3546400,
+        "date": "2026-12-07"
       }
     },
     "1721": {
@@ -32,12 +32,12 @@
         "symbol": "1721.T",
         "longName": "COMSYS Holdings Corporation",
         "currency": "JPY",
-        "price": 5749,
-        "previousClose": 5768,
-        "change": -19,
-        "changePercent": -0.3294036061026352,
-        "volume": 470500,
-        "date": "2026-12-04"
+        "price": 5691,
+        "previousClose": 5749,
+        "change": -58,
+        "changePercent": -1.0088711080187858,
+        "volume": 310200,
+        "date": "2026-12-07"
       }
     },
     "1801": {
@@ -45,12 +45,12 @@
         "symbol": "1801.T",
         "longName": "Taisei Corporation",
         "currency": "JPY",
-        "price": 11490,
-        "previousClose": 11870,
-        "change": -380,
-        "changePercent": -3.201347935973041,
-        "volume": 800800,
-        "date": "2026-12-04"
+        "price": 11355,
+        "previousClose": 11490,
+        "change": -135,
+        "changePercent": -1.1749347258485638,
+        "volume": 719200,
+        "date": "2026-12-07"
       }
     },
     "1802": {
@@ -58,12 +58,12 @@
         "symbol": "1802.T",
         "longName": "Obayashi Corporation",
         "currency": "JPY",
-        "price": 3459,
-        "previousClose": 3529,
-        "change": -70,
-        "changePercent": -1.9835647492207427,
-        "volume": 3415400,
-        "date": "2026-12-04"
+        "price": 3397,
+        "previousClose": 3459,
+        "change": -62,
+        "changePercent": -1.792425556519225,
+        "volume": 2725600,
+        "date": "2026-12-07"
       }
     },
     "1803": {
@@ -71,12 +71,12 @@
         "symbol": "1803.T",
         "longName": "Shimizu Corporation",
         "currency": "JPY",
-        "price": 2221,
-        "previousClose": 2284.5,
-        "change": -63.5,
-        "changePercent": -2.7796016633836724,
-        "volume": 2930200,
-        "date": "2026-12-04"
+        "price": 2218.5,
+        "previousClose": 2221,
+        "change": -2.5,
+        "changePercent": -0.11256190904997748,
+        "volume": 2445200,
+        "date": "2026-12-07"
       }
     },
     "1808": {
@@ -84,12 +84,12 @@
         "symbol": "1808.T",
         "longName": "HASEKO Corporation",
         "currency": "JPY",
-        "price": 2530.5,
-        "previousClose": 2540.5,
-        "change": -10,
-        "changePercent": -0.39362330249950794,
-        "volume": 824300,
-        "date": "2026-12-04"
+        "price": 2550,
+        "previousClose": 2530.5,
+        "change": 19.5,
+        "changePercent": 0.7705986959098993,
+        "volume": 788100,
+        "date": "2026-12-07"
       }
     },
     "1812": {
@@ -97,12 +97,12 @@
         "symbol": "1812.T",
         "longName": "Kajima Corporation",
         "currency": "JPY",
-        "price": 4707,
-        "previousClose": 4888,
-        "change": -181,
-        "changePercent": -3.702945990180033,
-        "volume": 2534000,
-        "date": "2026-12-04"
+        "price": 4701,
+        "previousClose": 4707,
+        "change": -6,
+        "changePercent": -0.12746972594008923,
+        "volume": 1783400,
+        "date": "2026-12-07"
       }
     },
     "1925": {
@@ -110,12 +110,12 @@
         "symbol": "1925.T",
         "longName": "Daiwa House Industry Co., Ltd.",
         "currency": "JPY",
-        "price": 2304.5,
-        "previousClose": 2313,
-        "change": -8.5,
-        "changePercent": -0.36748811067877213,
-        "volume": 4114100,
-        "date": "2026-12-04"
+        "price": 2316.5,
+        "previousClose": 2304.5,
+        "change": 12,
+        "changePercent": 0.5207203297895422,
+        "volume": 3185900,
+        "date": "2026-12-07"
       }
     },
     "1928": {
@@ -123,12 +123,12 @@
         "symbol": "1928.T",
         "longName": "Sekisui House, Ltd.",
         "currency": "JPY",
-        "price": 3376,
-        "previousClose": 3400,
-        "change": -24,
-        "changePercent": -0.7058823529411765,
-        "volume": 3680100,
-        "date": "2026-12-04"
+        "price": 3372,
+        "previousClose": 3376,
+        "change": -4,
+        "changePercent": -0.11848341232227488,
+        "volume": 2356800,
+        "date": "2026-12-07"
       }
     },
     "1963": {
@@ -136,12 +136,12 @@
         "symbol": "1963.T",
         "longName": "JGC Holdings Corporation",
         "currency": "JPY",
-        "price": 2077,
-        "previousClose": 2162.5,
-        "change": -85.5,
-        "changePercent": -3.953757225433526,
-        "volume": 964800,
-        "date": "2026-12-04"
+        "price": 2091.5,
+        "previousClose": 2077,
+        "change": 14.5,
+        "changePercent": 0.6981222917669716,
+        "volume": 705200,
+        "date": "2026-12-07"
       }
     },
     "2002": {
@@ -149,12 +149,12 @@
         "symbol": "2002.T",
         "longName": "Nisshin Seifun Group Inc.",
         "currency": "JPY",
-        "price": 2446,
-        "previousClose": 2423.5,
-        "change": 22.5,
-        "changePercent": 0.9284093253558903,
-        "volume": 1123800,
-        "date": "2026-12-04"
+        "price": 2427,
+        "previousClose": 2446,
+        "change": -19,
+        "changePercent": -0.776778413736713,
+        "volume": 1030600,
+        "date": "2026-12-07"
       }
     },
     "2269": {
@@ -162,12 +162,12 @@
         "symbol": "2269.T",
         "longName": "Meiji Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 4776,
-        "previousClose": 4725,
-        "change": 51,
-        "changePercent": 1.0793650793650795,
-        "volume": 1106400,
-        "date": "2026-12-04"
+        "price": 4782,
+        "previousClose": 4776,
+        "change": 6,
+        "changePercent": 0.12562814070351758,
+        "volume": 1180700,
+        "date": "2026-12-07"
       }
     },
     "2282": {
@@ -175,12 +175,12 @@
         "symbol": "2282.T",
         "longName": "NH Foods Ltd.",
         "currency": "JPY",
-        "price": 2050,
-        "previousClose": 2044,
-        "change": 6,
-        "changePercent": 0.29354207436399216,
-        "volume": 1372800,
-        "date": "2026-12-04"
+        "price": 2048.5,
+        "previousClose": 2050,
+        "change": -1.5,
+        "changePercent": -0.07317073170731707,
+        "volume": 1037800,
+        "date": "2026-12-07"
       }
     },
     "2413": {
@@ -188,12 +188,12 @@
         "symbol": "2413.T",
         "longName": "M3, Inc.",
         "currency": "JPY",
-        "price": 1688.5,
-        "previousClose": 1709.5,
-        "change": -21,
-        "changePercent": -1.2284293653114946,
-        "volume": 3442000,
-        "date": "2026-12-04"
+        "price": 1710,
+        "previousClose": 1688.5,
+        "change": 21.5,
+        "changePercent": 1.2733195143618596,
+        "volume": 2143600,
+        "date": "2026-12-07"
       }
     },
     "2432": {
@@ -201,12 +201,12 @@
         "symbol": "2432.T",
         "longName": "DeNA Co., Ltd.",
         "currency": "JPY",
-        "price": 2626,
-        "previousClose": 2624,
-        "change": 2,
-        "changePercent": 0.07621951219512195,
-        "volume": 867600,
-        "date": "2026-12-04"
+        "price": 2632.5,
+        "previousClose": 2626,
+        "change": 6.5,
+        "changePercent": 0.24752475247524752,
+        "volume": 884400,
+        "date": "2026-12-07"
       }
     },
     "2501": {
@@ -214,12 +214,12 @@
         "symbol": "2501.T",
         "longName": "Sapporo Breweries Limited",
         "currency": "JPY",
-        "price": 2187.5,
-        "previousClose": 2138,
-        "change": 49.5,
-        "changePercent": 2.315247895229186,
-        "volume": 1251500,
-        "date": "2026-12-04"
+        "price": 2188,
+        "previousClose": 2187.5,
+        "change": 0.5,
+        "changePercent": 0.022857142857142857,
+        "volume": 807700,
+        "date": "2026-12-07"
       }
     },
     "2502": {
@@ -227,12 +227,12 @@
         "symbol": "2502.T",
         "longName": "Asahi Group Holdings, Ltd.",
         "currency": "JPY",
-        "price": 1827.5,
-        "previousClose": 1801.5,
-        "change": 26,
-        "changePercent": 1.443241742991951,
-        "volume": 6395300,
-        "date": "2026-12-04"
+        "price": 1818,
+        "previousClose": 1827.5,
+        "change": -9.5,
+        "changePercent": -0.5198358413132695,
+        "volume": 4547600,
+        "date": "2026-12-07"
       }
     },
     "2503": {
@@ -240,12 +240,12 @@
         "symbol": "2503.T",
         "longName": "Kirin Holdings Company, Limited",
         "currency": "JPY",
-        "price": 3207,
-        "previousClose": 3178,
-        "change": 29,
-        "changePercent": 0.9125235997482695,
-        "volume": 2750600,
-        "date": "2026-12-04"
+        "price": 3203,
+        "previousClose": 3207,
+        "change": -4,
+        "changePercent": -0.12472715933894606,
+        "volume": 2781200,
+        "date": "2026-12-07"
       }
     },
     "2768": {
@@ -253,12 +253,12 @@
         "symbol": "2768.T",
         "longName": "Sojitz Corporation",
         "currency": "JPY",
-        "price": 5017,
-        "previousClose": 5130,
-        "change": -113,
-        "changePercent": -2.202729044834308,
-        "volume": 985300,
-        "date": "2026-12-04"
+        "price": 4998,
+        "previousClose": 5017,
+        "change": -19,
+        "changePercent": -0.3787123779150887,
+        "volume": 718600,
+        "date": "2026-12-07"
       }
     },
     "2801": {
@@ -266,12 +266,12 @@
         "symbol": "2801.T",
         "longName": "Kikkoman Corporation",
         "currency": "JPY",
-        "price": 1778,
-        "previousClose": 1762.5,
-        "change": 15.5,
-        "changePercent": 0.8794326241134751,
-        "volume": 3914500,
-        "date": "2026-12-04"
+        "price": 1761.5,
+        "previousClose": 1778,
+        "change": -16.5,
+        "changePercent": -0.9280089988751405,
+        "volume": 2880900,
+        "date": "2026-12-07"
       }
     },
     "2802": {
@@ -279,12 +279,12 @@
         "symbol": "2802.T",
         "longName": "Ajinomoto Co., Inc.",
         "currency": "JPY",
-        "price": 4344,
-        "previousClose": 4470,
-        "change": -126,
-        "changePercent": -2.8187919463087248,
-        "volume": 3470200,
-        "date": "2026-12-04"
+        "price": 4267,
+        "previousClose": 4344,
+        "change": -77,
+        "changePercent": -1.7725598526703499,
+        "volume": 2695100,
+        "date": "2026-12-07"
       }
     },
     "2871": {
@@ -292,12 +292,12 @@
         "symbol": "2871.T",
         "longName": "Nichirei Corporation",
         "currency": "JPY",
-        "price": 2336,
-        "previousClose": 2303,
-        "change": 33,
-        "changePercent": 1.4329135909683022,
-        "volume": 1061200,
-        "date": "2026-12-04"
+        "price": 2360.5,
+        "previousClose": 2336,
+        "change": 24.5,
+        "changePercent": 1.0488013698630136,
+        "volume": 878200,
+        "date": "2026-12-07"
       }
     },
     "2914": {
@@ -305,12 +305,12 @@
         "symbol": "2914.T",
         "longName": "Japan Tobacco Inc.",
         "currency": "JPY",
-        "price": 6088,
-        "previousClose": 6119,
-        "change": -31,
-        "changePercent": -0.5066187285504167,
-        "volume": 4511500,
-        "date": "2026-12-04"
+        "price": 6172,
+        "previousClose": 6088,
+        "change": 84,
+        "changePercent": 1.3797634691195795,
+        "volume": 4668900,
+        "date": "2026-12-07"
       }
     },
     "3086": {
@@ -318,12 +318,12 @@
         "symbol": "3086.T",
         "longName": "J. Front Retailing Co., Ltd.",
         "currency": "JPY",
-        "price": 3171,
-        "previousClose": 3183,
-        "change": -12,
-        "changePercent": -0.3770028275212064,
-        "volume": 1546200,
-        "date": "2026-12-04"
+        "price": 3071,
+        "previousClose": 3171,
+        "change": -100,
+        "changePercent": -3.1535793125197102,
+        "volume": 1338500,
+        "date": "2026-12-07"
       }
     },
     "3092": {
@@ -331,12 +331,12 @@
         "symbol": "3092.T",
         "longName": "ZOZO, Inc.",
         "currency": "JPY",
-        "price": 1163,
-        "previousClose": 1165.5,
-        "change": -2.5,
-        "changePercent": -0.21450021450021448,
-        "volume": 3461700,
-        "date": "2026-12-04"
+        "price": 1149,
+        "previousClose": 1163,
+        "change": -14,
+        "changePercent": -1.2037833190025795,
+        "volume": 2629600,
+        "date": "2026-12-07"
       }
     },
     "3099": {
@@ -344,12 +344,12 @@
         "symbol": "3099.T",
         "longName": "Isetan Mitsukoshi Holdings Ltd.",
         "currency": "JPY",
-        "price": 1830.5,
-        "previousClose": 1892,
-        "change": -61.5,
-        "changePercent": -3.2505285412262155,
-        "volume": 3588800,
-        "date": "2026-12-04"
+        "price": 1814,
+        "previousClose": 1830.5,
+        "change": -16.5,
+        "changePercent": -0.9013930620049166,
+        "volume": 2519200,
+        "date": "2026-12-07"
       }
     },
     "3289": {
@@ -357,12 +357,12 @@
         "symbol": "3289.T",
         "longName": "Tokyu Fudosan Holdings Corporation",
         "currency": "JPY",
-        "price": 1164.5,
-        "previousClose": 1178.5,
-        "change": -14,
-        "changePercent": -1.1879507848960544,
-        "volume": 2684300,
-        "date": "2026-12-04"
+        "price": 1165,
+        "previousClose": 1164.5,
+        "change": 0.5,
+        "changePercent": 0.042936882782310004,
+        "volume": 2304300,
+        "date": "2026-12-07"
       }
     },
     "3382": {
@@ -370,12 +370,12 @@
         "symbol": "3382.T",
         "longName": "Seven & i Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 2216,
-        "previousClose": 2248.5,
-        "change": -32.5,
-        "changePercent": -1.4454080498109851,
-        "volume": 10237000,
-        "date": "2026-12-04"
+        "price": 2223.5,
+        "previousClose": 2216,
+        "change": 7.5,
+        "changePercent": 0.33844765342960287,
+        "volume": 6482100,
+        "date": "2026-12-07"
       }
     },
     "3401": {
@@ -383,12 +383,12 @@
         "symbol": "3401.T",
         "longName": "Teijin Limited",
         "currency": "JPY",
-        "price": 1779,
-        "previousClose": 1817.5,
-        "change": -38.5,
-        "changePercent": -2.1182943603851445,
-        "volume": 642300,
-        "date": "2026-12-04"
+        "price": 1769.5,
+        "previousClose": 1779,
+        "change": -9.5,
+        "changePercent": -0.5340078695896571,
+        "volume": 694600,
+        "date": "2026-12-07"
       }
     },
     "3402": {
@@ -396,12 +396,12 @@
         "symbol": "3402.T",
         "longName": "Toray Industries, Inc.",
         "currency": "JPY",
-        "price": 1477,
-        "previousClose": 1520,
-        "change": -43,
-        "changePercent": -2.8289473684210527,
-        "volume": 6026300,
-        "date": "2026-12-04"
+        "price": 1460,
+        "previousClose": 1477,
+        "change": -17,
+        "changePercent": -1.1509817197020988,
+        "volume": 5059200,
+        "date": "2026-12-07"
       }
     },
     "3405": {
@@ -409,12 +409,12 @@
         "symbol": "3405.T",
         "longName": "Kuraray Co., Ltd.",
         "currency": "JPY",
-        "price": 1788,
-        "previousClose": 1810.5,
-        "change": -22.5,
-        "changePercent": -1.2427506213753108,
-        "volume": 1227600,
-        "date": "2026-12-04"
+        "price": 1802.5,
+        "previousClose": 1788,
+        "change": 14.5,
+        "changePercent": 0.8109619686800894,
+        "volume": 1094800,
+        "date": "2026-12-07"
       }
     },
     "3407": {
@@ -422,12 +422,12 @@
         "symbol": "3407.T",
         "longName": "Asahi Kasei Corporation",
         "currency": "JPY",
-        "price": 1664.5,
-        "previousClose": 1721,
-        "change": -56.5,
-        "changePercent": -3.2829750145264383,
-        "volume": 4991800,
-        "date": "2026-12-04"
+        "price": 1633,
+        "previousClose": 1664.5,
+        "change": -31.5,
+        "changePercent": -1.8924601982577351,
+        "volume": 4307000,
+        "date": "2026-12-07"
       }
     },
     "3436": {
@@ -435,12 +435,12 @@
         "symbol": "3436.T",
         "longName": "Sumco Corporation",
         "currency": "JPY",
-        "price": 2246,
-        "previousClose": 2496,
-        "change": -250,
-        "changePercent": -10.016025641025642,
-        "volume": 19616100,
-        "date": "2026-12-04"
+        "price": 2220,
+        "previousClose": 2246,
+        "change": -26,
+        "changePercent": -1.157613535173642,
+        "volume": 12809200,
+        "date": "2026-12-07"
       }
     },
     "3659": {
@@ -448,12 +448,12 @@
         "symbol": "3659.T",
         "longName": "NEXON Co., Ltd.",
         "currency": "JPY",
-        "price": 3236,
-        "previousClose": 3274,
-        "change": -38,
-        "changePercent": -1.1606597434331094,
-        "volume": 2404000,
-        "date": "2026-12-04"
+        "price": 3262,
+        "previousClose": 3236,
+        "change": 26,
+        "changePercent": 0.8034610630407911,
+        "volume": 1765800,
+        "date": "2026-12-07"
       }
     },
     "3697": {
@@ -461,12 +461,12 @@
         "symbol": "3697.T",
         "longName": "SHIFT Inc.",
         "currency": "JPY",
-        "price": 1272,
-        "previousClose": 1182,
-        "change": 90,
-        "changePercent": 7.614213197969544,
-        "volume": 11201800,
-        "date": "2026-12-04"
+        "price": 1275.5,
+        "previousClose": 1272,
+        "change": 3.5,
+        "changePercent": 0.2751572327044025,
+        "volume": 4797600,
+        "date": "2026-12-07"
       }
     },
     "3861": {
@@ -474,12 +474,12 @@
         "symbol": "3861.T",
         "longName": "Oji Holdings Corporation",
         "currency": "JPY",
-        "price": 840.5,
-        "previousClose": 834.0999755859375,
-        "change": 6.4000244140625,
-        "changePercent": 0.7672970388911255,
-        "volume": 3054400,
-        "date": "2026-12-04"
+        "price": 840.2,
+        "previousClose": 840.5,
+        "change": -0.2999999999999545,
+        "changePercent": -0.03569303985722243,
+        "volume": 2216500,
+        "date": "2026-12-07"
       }
     },
     "4004": {
@@ -487,12 +487,12 @@
         "symbol": "4004.T",
         "longName": "Resonac Holdings Corporation",
         "currency": "JPY",
-        "price": 14060,
-        "previousClose": 15620,
-        "change": -1560,
-        "changePercent": -9.98719590268886,
-        "volume": 5848900,
-        "date": "2026-12-04"
+        "price": 13205,
+        "previousClose": 14060,
+        "change": -855,
+        "changePercent": -6.081081081081082,
+        "volume": 4384600,
+        "date": "2026-12-07"
       }
     },
     "4005": {
@@ -500,12 +500,12 @@
         "symbol": "4005.T",
         "longName": "Sumitomo Chemical Company, Limited",
         "currency": "JPY",
-        "price": 471,
-        "previousClose": 489.5,
-        "change": -18.5,
-        "changePercent": -3.7793667007150153,
-        "volume": 14996800,
-        "date": "2026-12-04"
+        "price": 469.7,
+        "previousClose": 471,
+        "change": -1.3000000000000114,
+        "changePercent": -0.27600849256900456,
+        "volume": 11778300,
+        "date": "2026-12-07"
       }
     },
     "4021": {
@@ -513,12 +513,12 @@
         "symbol": "4021.T",
         "longName": "Nissan Chemical Corporation",
         "currency": "JPY",
-        "price": 6623,
-        "previousClose": 6933,
-        "change": -310,
-        "changePercent": -4.471368815808453,
-        "volume": 838800,
-        "date": "2026-12-04"
+        "price": 6565,
+        "previousClose": 6623,
+        "change": -58,
+        "changePercent": -0.8757360712667975,
+        "volume": 607100,
+        "date": "2026-12-07"
       }
     },
     "4042": {
@@ -526,12 +526,12 @@
         "symbol": "4042.T",
         "longName": "Tosoh Corporation",
         "currency": "JPY",
-        "price": 2483,
-        "previousClose": 2537.5,
-        "change": -54.5,
-        "changePercent": -2.147783251231527,
-        "volume": 1313200,
-        "date": "2026-12-04"
+        "price": 2480,
+        "previousClose": 2483,
+        "change": -3,
+        "changePercent": -0.12082158679017317,
+        "volume": 1139600,
+        "date": "2026-12-07"
       }
     },
     "4043": {
@@ -539,12 +539,12 @@
         "symbol": "4043.T",
         "longName": "Tokuyama Corporation",
         "currency": "JPY",
-        "price": 3615,
-        "previousClose": 3766,
-        "change": -151,
-        "changePercent": -4.009559214020181,
-        "volume": 444300,
-        "date": "2026-12-04"
+        "price": 3586,
+        "previousClose": 3615,
+        "change": -29,
+        "changePercent": -0.8022130013831258,
+        "volume": 310600,
+        "date": "2026-12-07"
       }
     },
     "4061": {
@@ -552,12 +552,12 @@
         "symbol": "4061.T",
         "longName": "Denka Company Limited",
         "currency": "JPY",
-        "price": 2819.5,
-        "previousClose": 2903,
-        "change": -83.5,
-        "changePercent": -2.8763348260420254,
-        "volume": 558800,
-        "date": "2026-12-04"
+        "price": 2796.5,
+        "previousClose": 2819.5,
+        "change": -23,
+        "changePercent": -0.815747472956198,
+        "volume": 484200,
+        "date": "2026-12-07"
       }
     },
     "4062": {
@@ -565,27 +565,27 @@
         "symbol": "4062.T",
         "longName": "Ibiden Co.,Ltd.",
         "currency": "JPY",
-        "price": 6052,
-        "previousClose": 6537,
-        "change": -485,
-        "changePercent": -7.419305491815818,
-        "volume": 54561700,
-        "date": "2026-12-04"
+        "price": 5805,
+        "previousClose": 6052,
+        "change": -247,
+        "changePercent": -4.0812954395241245,
+        "volume": 35174800,
+        "date": "2026-12-07"
       },
-      "current": "イビデンは、半導体用ICパッケージ基板などの電子事業と、排ガス浄化用DPF（ディーゼル・パティキュレート・フィルター）などを扱うセラミック事業を主軸として展開しています。特に先進的なICパッケージ基板は、生成AIやサーバー向けをはじめとする高機能半導体分野で強みを持ち、グローバル市場で事業を推進しています。",
-      "updates": "2026年11月30日に、GPU向け高機能ICパッケージ基板の生産能力増強を目的に、岐阜県の大野事業場へ約1,715億円の設備投資を実施し、2030年度から順次稼働させる計画を発表しました。また、あわせて岐阜県内での工場用地取得について公表しています。2026年10月29日発表の2027年3月期第2四半期累計連結決算では、売上高2,625億4600万円、営業利益601億1600万円（前年同期比84.6%増）となったことを公表しています。"
+      "current": "イビデンは、先端AIやデータセンター向けサーバーのCPU・GPUに使用される「ICパッケージ基板」を主力製品とする電子部品メーカーです。電子事業のほか、自動車の排ガス浄化用フィルター（SiC-DPF）や特殊炭素製品などを扱うセラミック事業を展開しています。",
+      "updates": "同社は2026年10月29日、2027年3月期第2四半期累計の連結営業利益が前年同期比84.6％増の601億1,600万円となり中間期として過去最高を記録したと公表しました。また、AIサーバー向け基板の増産に向けた約1,510億円の追加投資を発表したほか、同年11月30日には岐阜県大野町と新工場用地の取得に向けた基本協定を締結したと発表しています。"
     },
     "4063": {
       "quote": {
         "symbol": "4063.T",
         "longName": "Shin-Etsu Chemical Co., Ltd.",
         "currency": "JPY",
-        "price": 5979,
-        "previousClose": 6186,
-        "change": -207,
-        "changePercent": -3.3462657613967024,
-        "volume": 6581000,
-        "date": "2026-12-04"
+        "price": 5707,
+        "previousClose": 5979,
+        "change": -272,
+        "changePercent": -4.549255728382673,
+        "volume": 5771300,
+        "date": "2026-12-07"
       }
     },
     "4151": {
@@ -593,12 +593,12 @@
         "symbol": "4151.T",
         "longName": "Kyowa Kirin Co., Ltd.",
         "currency": "JPY",
-        "price": 2706,
-        "previousClose": 2714.5,
-        "change": -8.5,
-        "changePercent": -0.3131331736968134,
-        "volume": 1015300,
-        "date": "2026-12-04"
+        "price": 2711.5,
+        "previousClose": 2706,
+        "change": 5.5,
+        "changePercent": 0.20325203252032523,
+        "volume": 726100,
+        "date": "2026-12-07"
       }
     },
     "4183": {
@@ -606,12 +606,12 @@
         "symbol": "4183.T",
         "longName": "Mitsui Chemicals, Inc.",
         "currency": "JPY",
-        "price": 1698,
-        "previousClose": 1740,
-        "change": -42,
-        "changePercent": -2.413793103448276,
-        "volume": 3650600,
-        "date": "2026-12-04"
+        "price": 1685,
+        "previousClose": 1698,
+        "change": -13,
+        "changePercent": -0.7656065959952886,
+        "volume": 2940900,
+        "date": "2026-12-07"
       }
     },
     "4188": {
@@ -619,12 +619,12 @@
         "symbol": "4188.T",
         "longName": "Mitsubishi Chemical Group Corporation",
         "currency": "JPY",
-        "price": 1102.5,
-        "previousClose": 1148.5,
-        "change": -46,
-        "changePercent": -4.0052242054854155,
-        "volume": 6047700,
-        "date": "2026-12-04"
+        "price": 1103,
+        "previousClose": 1102.5,
+        "change": 0.5,
+        "changePercent": 0.045351473922902494,
+        "volume": 4417600,
+        "date": "2026-12-07"
       }
     },
     "4208": {
@@ -632,12 +632,12 @@
         "symbol": "4208.T",
         "longName": "UBE Corporation",
         "currency": "JPY",
-        "price": 3340,
-        "previousClose": 3394,
-        "change": -54,
-        "changePercent": -1.5910430170889804,
-        "volume": 687800,
-        "date": "2026-12-04"
+        "price": 3315,
+        "previousClose": 3340,
+        "change": -25,
+        "changePercent": -0.7485029940119761,
+        "volume": 390400,
+        "date": "2026-12-07"
       }
     },
     "4307": {
@@ -645,12 +645,12 @@
         "symbol": "4307.T",
         "longName": "Nomura Research Institute, Ltd.",
         "currency": "JPY",
-        "price": 7223,
-        "previousClose": 6950,
-        "change": 273,
-        "changePercent": 3.9280575539568345,
-        "volume": 3906600,
-        "date": "2026-12-04"
+        "price": 7449,
+        "previousClose": 7223,
+        "change": 226,
+        "changePercent": 3.1288938114356917,
+        "volume": 3879000,
+        "date": "2026-12-07"
       }
     },
     "4324": {
@@ -658,12 +658,12 @@
         "symbol": "4324.T",
         "longName": "Dentsu Group Inc.",
         "currency": "JPY",
-        "price": 3589,
-        "previousClose": 3592,
-        "change": -3,
-        "changePercent": -0.08351893095768374,
-        "volume": 1024900,
-        "date": "2026-12-04"
+        "price": 3520,
+        "previousClose": 3589,
+        "change": -69,
+        "changePercent": -1.9225410977988295,
+        "volume": 949600,
+        "date": "2026-12-07"
       }
     },
     "4385": {
@@ -671,12 +671,12 @@
         "symbol": "4385.T",
         "longName": "Mercari, Inc.",
         "currency": "JPY",
-        "price": 3365,
-        "previousClose": 3392,
-        "change": -27,
-        "changePercent": -0.7959905660377359,
-        "volume": 1274900,
-        "date": "2026-12-04"
+        "price": 3315,
+        "previousClose": 3365,
+        "change": -50,
+        "changePercent": -1.4858841010401187,
+        "volume": 1475400,
+        "date": "2026-12-07"
       }
     },
     "4452": {
@@ -684,12 +684,12 @@
         "symbol": "4452.T",
         "longName": "Kao Corporation",
         "currency": "JPY",
-        "price": 4236,
-        "previousClose": 4227,
-        "change": 9,
-        "changePercent": 0.21291696238466998,
-        "volume": 3102300,
-        "date": "2026-12-04"
+        "price": 4181,
+        "previousClose": 4236,
+        "change": -55,
+        "changePercent": -1.2983947119924457,
+        "volume": 2869500,
+        "date": "2026-12-07"
       }
     },
     "4502": {
@@ -697,12 +697,12 @@
         "symbol": "4502.T",
         "longName": "Takeda Pharmaceutical Company Limited",
         "currency": "JPY",
-        "price": 7394,
-        "previousClose": 7413,
-        "change": -19,
-        "changePercent": -0.25630648860110616,
-        "volume": 5198800,
-        "date": "2026-12-04"
+        "price": 7384,
+        "previousClose": 7394,
+        "change": -10,
+        "changePercent": -0.1352447930754666,
+        "volume": 3453900,
+        "date": "2026-12-07"
       }
     },
     "4503": {
@@ -710,12 +710,12 @@
         "symbol": "4503.T",
         "longName": "Astellas Pharma Inc.",
         "currency": "JPY",
-        "price": 2977,
-        "previousClose": 2990,
-        "change": -13,
-        "changePercent": -0.43478260869565216,
-        "volume": 7596300,
-        "date": "2026-12-04"
+        "price": 3002,
+        "previousClose": 2977,
+        "change": 25,
+        "changePercent": 0.8397715821296607,
+        "volume": 4639700,
+        "date": "2026-12-07"
       }
     },
     "4506": {
@@ -723,12 +723,12 @@
         "symbol": "4506.T",
         "longName": "Sumitomo Pharma Co., Ltd.",
         "currency": "JPY",
-        "price": 1965.5,
-        "previousClose": 2009,
-        "change": -43.5,
-        "changePercent": -2.1652563464410157,
-        "volume": 2647000,
-        "date": "2026-12-04"
+        "price": 2003.5,
+        "previousClose": 1965.5,
+        "change": 38,
+        "changePercent": 1.9333502925464259,
+        "volume": 2676000,
+        "date": "2026-12-07"
       }
     },
     "4507": {
@@ -736,12 +736,12 @@
         "symbol": "4507.T",
         "longName": "Shionogi & Co., Ltd.",
         "currency": "JPY",
-        "price": 3441,
-        "previousClose": 3386,
+        "price": 3496,
+        "previousClose": 3441,
         "change": 55,
-        "changePercent": 1.6243354991139987,
-        "volume": 4000200,
-        "date": "2026-12-04"
+        "changePercent": 1.5983725661145014,
+        "volume": 3625400,
+        "date": "2026-12-07"
       }
     },
     "4519": {
@@ -749,12 +749,12 @@
         "symbol": "4519.T",
         "longName": "Chugai Pharmaceutical Co., Ltd.",
         "currency": "JPY",
-        "price": 7454,
-        "previousClose": 7435,
-        "change": 19,
-        "changePercent": 0.25554808338937457,
-        "volume": 2427100,
-        "date": "2026-12-04"
+        "price": 7446,
+        "previousClose": 7454,
+        "change": -8,
+        "changePercent": -0.10732492621411323,
+        "volume": 1707000,
+        "date": "2026-12-07"
       }
     },
     "4523": {
@@ -762,12 +762,12 @@
         "symbol": "4523.T",
         "longName": "Eisai Co., Ltd.",
         "currency": "JPY",
-        "price": 5599,
-        "previousClose": 5654,
-        "change": -55,
-        "changePercent": -0.9727626459143969,
-        "volume": 1209500,
-        "date": "2026-12-04"
+        "price": 5579,
+        "previousClose": 5599,
+        "change": -20,
+        "changePercent": -0.3572066440435792,
+        "volume": 840800,
+        "date": "2026-12-07"
       }
     },
     "4543": {
@@ -775,12 +775,12 @@
         "symbol": "4543.T",
         "longName": "Terumo Corporation",
         "currency": "JPY",
-        "price": 2529,
-        "previousClose": 2517.5,
-        "change": 11.5,
-        "changePercent": 0.4568023833167826,
-        "volume": 6201000,
-        "date": "2026-12-04"
+        "price": 2548.5,
+        "previousClose": 2529,
+        "change": 19.5,
+        "changePercent": 0.771055753262159,
+        "volume": 4876600,
+        "date": "2026-12-07"
       }
     },
     "4568": {
@@ -788,12 +788,12 @@
         "symbol": "4568.T",
         "longName": "Daiichi Sankyo Company, Limited",
         "currency": "JPY",
-        "price": 2941.5,
-        "previousClose": 2879.5,
-        "change": 62,
-        "changePercent": 2.153151588817503,
-        "volume": 6468900,
-        "date": "2026-12-04"
+        "price": 3007,
+        "previousClose": 2941.5,
+        "change": 65.5,
+        "changePercent": 2.226755056943736,
+        "volume": 7220700,
+        "date": "2026-12-07"
       }
     },
     "4578": {
@@ -801,12 +801,12 @@
         "symbol": "4578.T",
         "longName": "Otsuka Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 13315,
-        "previousClose": 13135,
-        "change": 180,
-        "changePercent": 1.3703844689760183,
-        "volume": 1279000,
-        "date": "2026-12-04"
+        "price": 13460,
+        "previousClose": 13315,
+        "change": 145,
+        "changePercent": 1.0889973713856553,
+        "volume": 1070300,
+        "date": "2026-12-07"
       }
     },
     "4661": {
@@ -814,12 +814,12 @@
         "symbol": "4661.T",
         "longName": "Oriental Land Co., Ltd.",
         "currency": "JPY",
-        "price": 3775,
-        "previousClose": 3781,
-        "change": -6,
-        "changePercent": -0.15868817773075905,
-        "volume": 7036000,
-        "date": "2026-12-04"
+        "price": 3691,
+        "previousClose": 3775,
+        "change": -84,
+        "changePercent": -2.225165562913907,
+        "volume": 4169700,
+        "date": "2026-12-07"
       }
     },
     "4689": {
@@ -827,12 +827,12 @@
         "symbol": "4689.T",
         "longName": "LY Corporation",
         "currency": "JPY",
-        "price": 517.1,
-        "previousClose": 521.2999877929688,
-        "change": -4.199987792968727,
-        "changePercent": -0.8056757896255176,
-        "volume": 11017100,
-        "date": "2026-12-04"
+        "price": 514.5,
+        "previousClose": 517.0999755859375,
+        "change": -2.5999755859375,
+        "changePercent": -0.5027994021835738,
+        "volume": 11732200,
+        "date": "2026-12-07"
       }
     },
     "4704": {
@@ -840,12 +840,12 @@
         "symbol": "4704.T",
         "longName": "Trend Micro Incorporated",
         "currency": "JPY",
-        "price": 8238,
-        "previousClose": 8001,
-        "change": 237,
-        "changePercent": 2.962129733783277,
-        "volume": 2632600,
-        "date": "2026-12-04"
+        "price": 8737,
+        "previousClose": 8238,
+        "change": 499,
+        "changePercent": 6.057295460063123,
+        "volume": 2414500,
+        "date": "2026-12-07"
       }
     },
     "4751": {
@@ -853,12 +853,12 @@
         "symbol": "4751.T",
         "longName": "CyberAgent, Inc.",
         "currency": "JPY",
-        "price": 1326,
-        "previousClose": 1341,
-        "change": -15,
-        "changePercent": -1.1185682326621924,
-        "volume": 3243300,
-        "date": "2026-12-04"
+        "price": 1305,
+        "previousClose": 1326,
+        "change": -21,
+        "changePercent": -1.583710407239819,
+        "volume": 3810700,
+        "date": "2026-12-07"
       }
     },
     "4755": {
@@ -866,12 +866,12 @@
         "symbol": "4755.T",
         "longName": "Rakuten Group, Inc.",
         "currency": "JPY",
-        "price": 520,
-        "previousClose": 540,
-        "change": -20,
-        "changePercent": -3.7037037037037033,
-        "volume": 33534500,
-        "date": "2026-12-04"
+        "price": 511.5,
+        "previousClose": 520,
+        "change": -8.5,
+        "changePercent": -1.6346153846153848,
+        "volume": 22457000,
+        "date": "2026-12-07"
       }
     },
     "4901": {
@@ -879,12 +879,12 @@
         "symbol": "4901.T",
         "longName": "FUJIFILM Holdings Corporation",
         "currency": "JPY",
-        "price": 3942,
-        "previousClose": 3900,
-        "change": 42,
-        "changePercent": 1.0769230769230769,
-        "volume": 4305100,
-        "date": "2026-12-04"
+        "price": 3874,
+        "previousClose": 3942,
+        "change": -68,
+        "changePercent": -1.7250126839167934,
+        "volume": 4811400,
+        "date": "2026-12-07"
       }
     },
     "4902": {
@@ -892,12 +892,12 @@
         "symbol": "4902.T",
         "longName": "Konica Minolta, Inc.",
         "currency": "JPY",
-        "price": 563.9,
-        "previousClose": 570.4000244140625,
-        "change": -6.500024414062523,
-        "changePercent": -1.1395554235362464,
-        "volume": 2803100,
-        "date": "2026-12-04"
+        "price": 567.6,
+        "previousClose": 563.9000244140625,
+        "change": 3.6999755859375227,
+        "changePercent": 0.6561403485985118,
+        "volume": 2768000,
+        "date": "2026-12-07"
       }
     },
     "4911": {
@@ -905,12 +905,12 @@
         "symbol": "4911.T",
         "longName": "Shiseido Company, Limited",
         "currency": "JPY",
-        "price": 4352,
-        "previousClose": 4401,
-        "change": -49,
-        "changePercent": -1.1133833219722788,
-        "volume": 2998100,
-        "date": "2026-12-04"
+        "price": 4350,
+        "previousClose": 4352,
+        "change": -2,
+        "changePercent": -0.04595588235294117,
+        "volume": 1874200,
+        "date": "2026-12-07"
       }
     },
     "5019": {
@@ -918,12 +918,12 @@
         "symbol": "5019.T",
         "longName": "Idemitsu Kosan Co.,Ltd.",
         "currency": "JPY",
-        "price": 1220,
-        "previousClose": 1235.5,
-        "change": -15.5,
-        "changePercent": -1.2545528126264671,
-        "volume": 6331700,
-        "date": "2026-12-04"
+        "price": 1242,
+        "previousClose": 1220,
+        "change": 22,
+        "changePercent": 1.8032786885245904,
+        "volume": 4853300,
+        "date": "2026-12-07"
       }
     },
     "5020": {
@@ -931,12 +931,12 @@
         "symbol": "5020.T",
         "longName": "ENEOS Holdings, Inc.",
         "currency": "JPY",
-        "price": 1239,
-        "previousClose": 1267,
-        "change": -28,
-        "changePercent": -2.209944751381215,
-        "volume": 7087900,
-        "date": "2026-12-04"
+        "price": 1258,
+        "previousClose": 1239,
+        "change": 19,
+        "changePercent": 1.533494753833737,
+        "volume": 7172100,
+        "date": "2026-12-07"
       }
     },
     "5101": {
@@ -944,12 +944,12 @@
         "symbol": "5101.T",
         "longName": "The Yokohama Rubber Company, Limited",
         "currency": "JPY",
-        "price": 6992,
-        "previousClose": 7128,
-        "change": -136,
-        "changePercent": -1.9079685746352413,
-        "volume": 1171300,
-        "date": "2026-12-04"
+        "price": 7061,
+        "previousClose": 6992,
+        "change": 69,
+        "changePercent": 0.9868421052631579,
+        "volume": 841800,
+        "date": "2026-12-07"
       }
     },
     "5108": {
@@ -957,12 +957,12 @@
         "symbol": "5108.T",
         "longName": "Bridgestone Corporation",
         "currency": "JPY",
-        "price": 4367,
-        "previousClose": 4378,
-        "change": -11,
-        "changePercent": -0.25125628140703515,
-        "volume": 3400300,
-        "date": "2026-12-04"
+        "price": 4400,
+        "previousClose": 4367,
+        "change": 33,
+        "changePercent": 0.7556675062972292,
+        "volume": 2605600,
+        "date": "2026-12-07"
       }
     },
     "5201": {
@@ -970,12 +970,12 @@
         "symbol": "5201.T",
         "longName": "AGC Inc.",
         "currency": "JPY",
-        "price": 4862,
-        "previousClose": 5042,
-        "change": -180,
-        "changePercent": -3.5700119000396673,
-        "volume": 1755000,
-        "date": "2026-12-04"
+        "price": 4829,
+        "previousClose": 4862,
+        "change": -33,
+        "changePercent": -0.6787330316742082,
+        "volume": 1275000,
+        "date": "2026-12-07"
       }
     },
     "5214": {
@@ -983,12 +983,12 @@
         "symbol": "5214.T",
         "longName": "Nippon Electric Glass Co., Ltd.",
         "currency": "JPY",
-        "price": 4860,
-        "previousClose": 5067,
-        "change": -207,
-        "changePercent": -4.085257548845471,
-        "volume": 460600,
-        "date": "2026-12-04"
+        "price": 4752,
+        "previousClose": 4860,
+        "change": -108,
+        "changePercent": -2.2222222222222223,
+        "volume": 330200,
+        "date": "2026-12-07"
       }
     },
     "5233": {
@@ -996,12 +996,12 @@
         "symbol": "5233.T",
         "longName": "Taiheiyo Cement Corporation",
         "currency": "JPY",
-        "price": 3874,
-        "previousClose": 3941,
-        "change": -67,
-        "changePercent": -1.700076122811469,
-        "volume": 450000,
-        "date": "2026-12-04"
+        "price": 3875,
+        "previousClose": 3874,
+        "change": 1,
+        "changePercent": 0.02581311306143521,
+        "volume": 299100,
+        "date": "2026-12-07"
       }
     },
     "5301": {
@@ -1009,12 +1009,12 @@
         "symbol": "5301.T",
         "longName": "Tokai Carbon Co., Ltd.",
         "currency": "JPY",
-        "price": 1551,
-        "previousClose": 1604.5,
-        "change": -53.5,
-        "changePercent": -3.3343720785291366,
-        "volume": 1372900,
-        "date": "2026-12-04"
+        "price": 1518,
+        "previousClose": 1551,
+        "change": -33,
+        "changePercent": -2.127659574468085,
+        "volume": 1096100,
+        "date": "2026-12-07"
       }
     },
     "5332": {
@@ -1022,12 +1022,12 @@
         "symbol": "5332.T",
         "longName": "TOTO LTD.",
         "currency": "JPY",
-        "price": 5394,
-        "previousClose": 5658,
-        "change": -264,
-        "changePercent": -4.665959703075292,
-        "volume": 941400,
-        "date": "2026-12-04"
+        "price": 5310,
+        "previousClose": 5394,
+        "change": -84,
+        "changePercent": -1.557285873192436,
+        "volume": 682800,
+        "date": "2026-12-07"
       }
     },
     "5333": {
@@ -1035,12 +1035,12 @@
         "symbol": "5333.T",
         "longName": "NGK Corporation",
         "currency": "JPY",
-        "price": 4642,
-        "previousClose": 4876,
-        "change": -234,
-        "changePercent": -4.799015586546349,
-        "volume": 1254000,
-        "date": "2026-12-04"
+        "price": 4571,
+        "previousClose": 4642,
+        "change": -71,
+        "changePercent": -1.5295131408875486,
+        "volume": 1099400,
+        "date": "2026-12-07"
       }
     },
     "5401": {
@@ -1048,12 +1048,12 @@
         "symbol": "5401.T",
         "longName": "Nippon Steel Corporation",
         "currency": "JPY",
-        "price": 683.7,
-        "previousClose": 693.7000122070312,
-        "change": -10.000012207031205,
-        "changePercent": -1.4415470709328388,
-        "volume": 31117700,
-        "date": "2026-12-04"
+        "price": 697.7,
+        "previousClose": 683.7000122070312,
+        "change": 13.999987792968795,
+        "changePercent": 2.047679909756892,
+        "volume": 25943900,
+        "date": "2026-12-07"
       }
     },
     "5406": {
@@ -1061,12 +1061,12 @@
         "symbol": "5406.T",
         "longName": "Kobe Steel, Ltd.",
         "currency": "JPY",
-        "price": 1957,
-        "previousClose": 1976.5,
-        "change": -19.5,
-        "changePercent": -0.986592461421705,
-        "volume": 1636700,
-        "date": "2026-12-04"
+        "price": 1973,
+        "previousClose": 1957,
+        "change": 16,
+        "changePercent": 0.8175779253960144,
+        "volume": 1435000,
+        "date": "2026-12-07"
       }
     },
     "5411": {
@@ -1074,12 +1074,12 @@
         "symbol": "5411.T",
         "longName": "JFE Holdings, Inc.",
         "currency": "JPY",
-        "price": 1843,
-        "previousClose": 1862,
-        "change": -19,
-        "changePercent": -1.0204081632653061,
-        "volume": 3675800,
-        "date": "2026-12-04"
+        "price": 1863.5,
+        "previousClose": 1843,
+        "change": 20.5,
+        "changePercent": 1.112316874660879,
+        "volume": 3471600,
+        "date": "2026-12-07"
       }
     },
     "5631": {
@@ -1087,12 +1087,12 @@
         "symbol": "5631.T",
         "longName": "The Japan Steel Works, Ltd.",
         "currency": "JPY",
-        "price": 5069,
-        "previousClose": 5310,
-        "change": -241,
-        "changePercent": -4.5386064030131825,
-        "volume": 774200,
-        "date": "2026-12-04"
+        "price": 5065,
+        "previousClose": 5069,
+        "change": -4,
+        "changePercent": -0.0789110278161373,
+        "volume": 629300,
+        "date": "2026-12-07"
       }
     },
     "5706": {
@@ -1100,12 +1100,12 @@
         "symbol": "5706.T",
         "longName": "Mitsui Kinzoku Company, Limited",
         "currency": "JPY",
-        "price": 1282.5,
-        "previousClose": 1424.5,
-        "change": -142,
-        "changePercent": -9.968409968409969,
-        "volume": 26889900,
-        "date": "2026-12-04"
+        "price": 1224.5,
+        "previousClose": 1282.5,
+        "change": -58,
+        "changePercent": -4.522417153996101,
+        "volume": 15608800,
+        "date": "2026-12-07"
       }
     },
     "5711": {
@@ -1113,12 +1113,12 @@
         "symbol": "5711.T",
         "longName": "Mitsubishi Materials Corporation",
         "currency": "JPY",
-        "price": 3869,
-        "previousClose": 4066,
-        "change": -197,
-        "changePercent": -4.845056566650271,
-        "volume": 1656100,
-        "date": "2026-12-04"
+        "price": 3876,
+        "previousClose": 3869,
+        "change": 7,
+        "changePercent": 0.18092530369604548,
+        "volume": 1272000,
+        "date": "2026-12-07"
       }
     },
     "5713": {
@@ -1126,12 +1126,12 @@
         "symbol": "5713.T",
         "longName": "Sumitomo Metal Mining Co., Ltd.",
         "currency": "JPY",
-        "price": 6273,
-        "previousClose": 6622,
-        "change": -349,
-        "changePercent": -5.270311084264573,
-        "volume": 3391100,
-        "date": "2026-12-04"
+        "price": 6323,
+        "previousClose": 6273,
+        "change": 50,
+        "changePercent": 0.7970667941973538,
+        "volume": 2568800,
+        "date": "2026-12-07"
       }
     },
     "5714": {
@@ -1139,12 +1139,12 @@
         "symbol": "5714.T",
         "longName": "Dowa Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 7843,
-        "previousClose": 8120,
-        "change": -277,
-        "changePercent": -3.411330049261084,
-        "volume": 745500,
-        "date": "2026-12-04"
+        "price": 7561,
+        "previousClose": 7843,
+        "change": -282,
+        "changePercent": -3.5955629223511414,
+        "volume": 804400,
+        "date": "2026-12-07"
       }
     },
     "5801": {
@@ -1152,12 +1152,12 @@
         "symbol": "5801.T",
         "longName": "Furukawa Electric Co., Ltd.",
         "currency": "JPY",
-        "price": 2107.5,
-        "previousClose": 2273.5,
-        "change": -166,
-        "changePercent": -7.301517484055421,
-        "volume": 76810100,
-        "date": "2026-12-04"
+        "price": 2004,
+        "previousClose": 2107.5,
+        "change": -103.5,
+        "changePercent": -4.911032028469751,
+        "volume": 53325600,
+        "date": "2026-12-07"
       }
     },
     "5802": {
@@ -1165,12 +1165,12 @@
         "symbol": "5802.T",
         "longName": "Sumitomo Electric Industries, Ltd.",
         "currency": "JPY",
-        "price": 1543.5,
-        "previousClose": 1592.5,
-        "change": -49,
-        "changePercent": -3.076923076923077,
-        "volume": 47290700,
-        "date": "2026-12-04"
+        "price": 1452.5,
+        "previousClose": 1543.5,
+        "change": -91,
+        "changePercent": -5.895691609977324,
+        "volume": 29022100,
+        "date": "2026-12-07"
       }
     },
     "5803": {
@@ -1178,12 +1178,12 @@
         "symbol": "5803.T",
         "longName": "Fujikura Ltd.",
         "currency": "JPY",
-        "price": 2468,
-        "previousClose": 2597.5,
-        "change": -129.5,
-        "changePercent": -4.985563041385948,
-        "volume": 105711400,
-        "date": "2026-12-04"
+        "price": 2343.5,
+        "previousClose": 2468,
+        "change": -124.5,
+        "changePercent": -5.044570502431118,
+        "volume": 68026900,
+        "date": "2026-12-07"
       }
     },
     "5831": {
@@ -1191,12 +1191,12 @@
         "symbol": "5831.T",
         "longName": "Shizuoka Financial Group,Inc.",
         "currency": "JPY",
-        "price": 2976.5,
-        "previousClose": 3097,
-        "change": -120.5,
-        "changePercent": -3.890862124636745,
-        "volume": 2125400,
-        "date": "2026-12-04"
+        "price": 2961.5,
+        "previousClose": 2976.5,
+        "change": -15,
+        "changePercent": -0.5039475894506971,
+        "volume": 1649100,
+        "date": "2026-12-07"
       }
     },
     "6098": {
@@ -1204,12 +1204,12 @@
         "symbol": "6098.T",
         "longName": "Recruit Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 16980,
-        "previousClose": 17280,
-        "change": -300,
-        "changePercent": -1.7361111111111112,
-        "volume": 4302600,
-        "date": "2026-12-04"
+        "price": 16720,
+        "previousClose": 16980,
+        "change": -260,
+        "changePercent": -1.5312131919905771,
+        "volume": 3592400,
+        "date": "2026-12-07"
       }
     },
     "6103": {
@@ -1217,12 +1217,12 @@
         "symbol": "6103.T",
         "longName": "Okuma Corporation",
         "currency": "JPY",
-        "price": 4000,
-        "previousClose": 4145,
-        "change": -145,
-        "changePercent": -3.4981905910735827,
-        "volume": 353900,
-        "date": "2026-12-04"
+        "price": 3940,
+        "previousClose": 4000,
+        "change": -60,
+        "changePercent": -1.5,
+        "volume": 333100,
+        "date": "2026-12-07"
       }
     },
     "6113": {
@@ -1230,12 +1230,12 @@
         "symbol": "6113.T",
         "longName": "Amada Co., Ltd.",
         "currency": "JPY",
-        "price": 2349,
-        "previousClose": 2473,
-        "change": -124,
-        "changePercent": -5.014152850788516,
-        "volume": 1916000,
-        "date": "2026-12-04"
+        "price": 2355,
+        "previousClose": 2349,
+        "change": 6,
+        "changePercent": 0.2554278416347382,
+        "volume": 1643700,
+        "date": "2026-12-07"
       }
     },
     "6146": {
@@ -1243,12 +1243,12 @@
         "symbol": "6146.T",
         "longName": "Disco Corporation",
         "currency": "JPY",
-        "price": 45760,
-        "previousClose": 48900,
-        "change": -3140,
-        "changePercent": -6.421267893660532,
-        "volume": 2783500,
-        "date": "2026-12-04"
+        "price": 45170,
+        "previousClose": 45760,
+        "change": -590,
+        "changePercent": -1.2893356643356644,
+        "volume": 2121000,
+        "date": "2026-12-07"
       }
     },
     "6178": {
@@ -1256,12 +1256,12 @@
         "symbol": "6178.T",
         "longName": "Japan Post Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 2384,
-        "previousClose": 2426.5,
-        "change": -42.5,
-        "changePercent": -1.7514939212858027,
-        "volume": 3583200,
-        "date": "2026-12-04"
+        "price": 2360.5,
+        "previousClose": 2384,
+        "change": -23.5,
+        "changePercent": -0.985738255033557,
+        "volume": 3438000,
+        "date": "2026-12-07"
       }
     },
     "6273": {
@@ -1269,12 +1269,12 @@
         "symbol": "6273.T",
         "longName": "SMC Corporation",
         "currency": "JPY",
-        "price": 60990,
-        "previousClose": 63650,
-        "change": -2660,
-        "changePercent": -4.179104477611941,
-        "volume": 337700,
-        "date": "2026-12-04"
+        "price": 60510,
+        "previousClose": 60990,
+        "change": -480,
+        "changePercent": -0.7870142646335464,
+        "volume": 260600,
+        "date": "2026-12-07"
       }
     },
     "6301": {
@@ -1282,12 +1282,12 @@
         "symbol": "6301.T",
         "longName": "Komatsu Ltd.",
         "currency": "JPY",
-        "price": 6045,
-        "previousClose": 6203,
-        "change": -158,
-        "changePercent": -2.5471546026116396,
-        "volume": 2583200,
-        "date": "2026-12-04"
+        "price": 6075,
+        "previousClose": 6045,
+        "change": 30,
+        "changePercent": 0.49627791563275436,
+        "volume": 2361300,
+        "date": "2026-12-07"
       }
     },
     "6302": {
@@ -1295,12 +1295,12 @@
         "symbol": "6302.T",
         "longName": "Sumitomo Heavy Industries, Ltd.",
         "currency": "JPY",
-        "price": 5050,
-        "previousClose": 5247,
-        "change": -197,
-        "changePercent": -3.75452639603583,
-        "volume": 571900,
-        "date": "2026-12-04"
+        "price": 5060,
+        "previousClose": 5050,
+        "change": 10,
+        "changePercent": 0.19801980198019803,
+        "volume": 469800,
+        "date": "2026-12-07"
       }
     },
     "6305": {
@@ -1308,12 +1308,12 @@
         "symbol": "6305.T",
         "longName": "Hitachi Construction Machinery Co., Ltd.",
         "currency": "JPY",
-        "price": 4972,
-        "previousClose": 5095,
-        "change": -123,
-        "changePercent": -2.4141315014720317,
-        "volume": 1082700,
-        "date": "2026-12-04"
+        "price": 5002,
+        "previousClose": 4972,
+        "change": 30,
+        "changePercent": 0.6033789219629927,
+        "volume": 800500,
+        "date": "2026-12-07"
       }
     },
     "6326": {
@@ -1321,12 +1321,12 @@
         "symbol": "6326.T",
         "longName": "Kubota Corporation",
         "currency": "JPY",
-        "price": 2470.5,
-        "previousClose": 2507.5,
-        "change": -37,
-        "changePercent": -1.4755732801595214,
-        "volume": 4037800,
-        "date": "2026-12-04"
+        "price": 2478.5,
+        "previousClose": 2470.5,
+        "change": 8,
+        "changePercent": 0.32382108884841126,
+        "volume": 4066000,
+        "date": "2026-12-07"
       }
     },
     "6361": {
@@ -1334,12 +1334,12 @@
         "symbol": "6361.T",
         "longName": "Ebara Corporation",
         "currency": "JPY",
-        "price": 3630,
-        "previousClose": 3874,
-        "change": -244,
-        "changePercent": -6.298399586990191,
-        "volume": 3301100,
-        "date": "2026-12-04"
+        "price": 3554,
+        "previousClose": 3630,
+        "change": -76,
+        "changePercent": -2.09366391184573,
+        "volume": 2603800,
+        "date": "2026-12-07"
       }
     },
     "6367": {
@@ -1347,12 +1347,12 @@
         "symbol": "6367.T",
         "longName": "Daikin Industries,Ltd.",
         "currency": "JPY",
-        "price": 24300,
+        "price": 24130,
         "previousClose": 24300,
-        "change": 0,
-        "changePercent": 0,
-        "volume": 870800,
-        "date": "2026-12-04"
+        "change": -170,
+        "changePercent": -0.6995884773662552,
+        "volume": 621600,
+        "date": "2026-12-07"
       }
     },
     "6471": {
@@ -1360,12 +1360,12 @@
         "symbol": "6471.T",
         "longName": "NSK Ltd.",
         "currency": "JPY",
-        "price": 977.1,
-        "previousClose": 977.7000122070312,
-        "change": -0.6000122070312273,
-        "changePercent": -0.061369765729753584,
-        "volume": 4747100,
-        "date": "2026-12-04"
+        "price": 977.7,
+        "previousClose": 977.0999755859375,
+        "change": 0.6000244140625455,
+        "changePercent": 0.06140870218553929,
+        "volume": 3060700,
+        "date": "2026-12-07"
       }
     },
     "6472": {
@@ -1373,12 +1373,12 @@
         "symbol": "6472.T",
         "longName": "NTN Corporation",
         "currency": "JPY",
-        "price": 329.2,
-        "previousClose": 333.79998779296875,
-        "change": -4.599987792968761,
-        "changePercent": -1.378067094424758,
-        "volume": 5512500,
-        "date": "2026-12-04"
+        "price": 325.9,
+        "previousClose": 329.20001220703125,
+        "change": -3.3000122070312727,
+        "changePercent": -1.0024338045759007,
+        "volume": 4213500,
+        "date": "2026-12-07"
       }
     },
     "6473": {
@@ -1386,12 +1386,12 @@
         "symbol": "6473.T",
         "longName": "JTEKT Corporation",
         "currency": "JPY",
-        "price": 2003,
-        "previousClose": 2071,
-        "change": -68,
-        "changePercent": -3.283437952679865,
-        "volume": 1637900,
-        "date": "2026-12-04"
+        "price": 2006,
+        "previousClose": 2003,
+        "change": 3,
+        "changePercent": 0.14977533699450823,
+        "volume": 861900,
+        "date": "2026-12-07"
       }
     },
     "6479": {
@@ -1399,12 +1399,12 @@
         "symbol": "6479.T",
         "longName": "MINEBEA MITSUMI Inc.",
         "currency": "JPY",
-        "price": 2830,
-        "previousClose": 2968.5,
-        "change": -138.5,
-        "changePercent": -4.665656055246758,
-        "volume": 4393400,
-        "date": "2026-12-04"
+        "price": 2815,
+        "previousClose": 2830,
+        "change": -15,
+        "changePercent": -0.5300353356890459,
+        "volume": 3315400,
+        "date": "2026-12-07"
       }
     },
     "6501": {
@@ -1412,12 +1412,12 @@
         "symbol": "6501.T",
         "longName": "Hitachi, Ltd.",
         "currency": "JPY",
-        "price": 5682,
-        "previousClose": 5768,
-        "change": -86,
-        "changePercent": -1.4909847434119279,
-        "volume": 10972200,
-        "date": "2026-12-04"
+        "price": 5655,
+        "previousClose": 5682,
+        "change": -27,
+        "changePercent": -0.4751847940865892,
+        "volume": 8928000,
+        "date": "2026-12-07"
       }
     },
     "6503": {
@@ -1425,12 +1425,12 @@
         "symbol": "6503.T",
         "longName": "Mitsubishi Electric Corporation",
         "currency": "JPY",
-        "price": 5009,
-        "previousClose": 5098,
-        "change": -89,
-        "changePercent": -1.7457826598666144,
-        "volume": 7363300,
-        "date": "2026-12-04"
+        "price": 4943,
+        "previousClose": 5009,
+        "change": -66,
+        "changePercent": -1.317628269115592,
+        "volume": 6193100,
+        "date": "2026-12-07"
       }
     },
     "6504": {
@@ -1438,12 +1438,12 @@
         "symbol": "6504.T",
         "longName": "Fuji Electric Co., Ltd.",
         "currency": "JPY",
-        "price": 11435,
-        "previousClose": 11945,
-        "change": -510,
-        "changePercent": -4.269568857262453,
-        "volume": 962900,
-        "date": "2026-12-04"
+        "price": 11320,
+        "previousClose": 11435,
+        "change": -115,
+        "changePercent": -1.0056843025797988,
+        "volume": 709300,
+        "date": "2026-12-07"
       }
     },
     "6506": {
@@ -1451,12 +1451,12 @@
         "symbol": "6506.T",
         "longName": "YASKAWA Electric Corporation",
         "currency": "JPY",
-        "price": 3675,
-        "previousClose": 3893,
-        "change": -218,
-        "changePercent": -5.59979450295402,
-        "volume": 3776800,
-        "date": "2026-12-04"
+        "price": 3613,
+        "previousClose": 3675,
+        "change": -62,
+        "changePercent": -1.6870748299319727,
+        "volume": 2429900,
+        "date": "2026-12-07"
       }
     },
     "6526": {
@@ -1464,12 +1464,12 @@
         "symbol": "6526.T",
         "longName": "Socionext Inc.",
         "currency": "JPY",
-        "price": 1744.5,
-        "previousClose": 1829.5,
-        "change": -85,
-        "changePercent": -4.646078163432632,
-        "volume": 7970700,
-        "date": "2026-12-04"
+        "price": 1732.5,
+        "previousClose": 1744.5,
+        "change": -12,
+        "changePercent": -0.6878761822871883,
+        "volume": 5414900,
+        "date": "2026-12-07"
       }
     },
     "6532": {
@@ -1477,12 +1477,12 @@
         "symbol": "6532.T",
         "longName": "Baycurrent, Inc.",
         "currency": "JPY",
-        "price": 14765,
-        "previousClose": 14560,
-        "change": 205,
-        "changePercent": 1.407967032967033,
-        "volume": 2913200,
-        "date": "2026-12-04"
+        "price": 15035,
+        "previousClose": 14765,
+        "change": 270,
+        "changePercent": 1.8286488316965797,
+        "volume": 1650900,
+        "date": "2026-12-07"
       }
     },
     "6645": {
@@ -1490,12 +1490,12 @@
         "symbol": "6645.T",
         "longName": "OMRON Corporation",
         "currency": "JPY",
-        "price": 4831,
-        "previousClose": 5028,
-        "change": -197,
-        "changePercent": -3.9180588703261736,
-        "volume": 1519400,
-        "date": "2026-12-04"
+        "price": 4940,
+        "previousClose": 4831,
+        "change": 109,
+        "changePercent": 2.2562616435520595,
+        "volume": 1467800,
+        "date": "2026-12-07"
       }
     },
     "6701": {
@@ -1503,12 +1503,12 @@
         "symbol": "6701.T",
         "longName": "NEC Corporation",
         "currency": "JPY",
-        "price": 5179,
-        "previousClose": 5052,
-        "change": 127,
-        "changePercent": 2.5138558986539983,
-        "volume": 8497500,
-        "date": "2026-12-04"
+        "price": 5313,
+        "previousClose": 5179,
+        "change": 134,
+        "changePercent": 2.587372079552037,
+        "volume": 9116400,
+        "date": "2026-12-07"
       }
     },
     "6702": {
@@ -1516,12 +1516,12 @@
         "symbol": "6702.T",
         "longName": "Fujitsu Limited",
         "currency": "JPY",
-        "price": 3931,
-        "previousClose": 3731,
-        "change": 200,
-        "changePercent": 5.3604931653712145,
-        "volume": 11596000,
-        "date": "2026-12-04"
+        "price": 3985,
+        "previousClose": 3931,
+        "change": 54,
+        "changePercent": 1.3736962604935132,
+        "volume": 8891000,
+        "date": "2026-12-07"
       }
     },
     "6723": {
@@ -1529,12 +1529,12 @@
         "symbol": "6723.T",
         "longName": "Renesas Electronics Corporation",
         "currency": "JPY",
-        "price": 2809.5,
-        "previousClose": 2958.5,
-        "change": -149,
-        "changePercent": -5.036335981071489,
-        "volume": 13558700,
-        "date": "2026-12-04"
+        "price": 2762.5,
+        "previousClose": 2809.5,
+        "change": -47,
+        "changePercent": -1.6728955330129918,
+        "volume": 11774900,
+        "date": "2026-12-07"
       }
     },
     "6724": {
@@ -1542,12 +1542,12 @@
         "symbol": "6724.T",
         "longName": "Seiko Epson Corporation",
         "currency": "JPY",
-        "price": 2872,
-        "previousClose": 2929,
-        "change": -57,
-        "changePercent": -1.9460566746329806,
-        "volume": 1551400,
-        "date": "2026-12-04"
+        "price": 2882,
+        "previousClose": 2872,
+        "change": 10,
+        "changePercent": 0.34818941504178275,
+        "volume": 1268000,
+        "date": "2026-12-07"
       }
     },
     "6752": {
@@ -1555,12 +1555,12 @@
         "symbol": "6752.T",
         "longName": "Panasonic Holdings Corporation",
         "currency": "JPY",
-        "price": 3169,
-        "previousClose": 3335,
-        "change": -166,
-        "changePercent": -4.977511244377811,
-        "volume": 13450600,
-        "date": "2026-12-04"
+        "price": 3053,
+        "previousClose": 3169,
+        "change": -116,
+        "changePercent": -3.6604607131587255,
+        "volume": 12405000,
+        "date": "2026-12-07"
       }
     },
     "6753": {
@@ -1568,12 +1568,12 @@
         "symbol": "6753.T",
         "longName": "Sharp Corporation",
         "currency": "JPY",
-        "price": 432,
-        "previousClose": 428,
-        "change": 4,
-        "changePercent": 0.9345794392523363,
-        "volume": 4587500,
-        "date": "2026-12-04"
+        "price": 425,
+        "previousClose": 432,
+        "change": -7,
+        "changePercent": -1.6203703703703702,
+        "volume": 2885100,
+        "date": "2026-12-07"
       }
     },
     "6758": {
@@ -1581,12 +1581,12 @@
         "symbol": "6758.T",
         "longName": "Sony Group Corporation",
         "currency": "JPY",
-        "price": 4247,
-        "previousClose": 4339,
-        "change": -92,
-        "changePercent": -2.1203042175616504,
-        "volume": 19570600,
-        "date": "2026-12-04"
+        "price": 4237,
+        "previousClose": 4247,
+        "change": -10,
+        "changePercent": -0.23546032493524843,
+        "volume": 11621400,
+        "date": "2026-12-07"
       }
     },
     "6762": {
@@ -1594,12 +1594,12 @@
         "symbol": "6762.T",
         "longName": "TDK Corporation",
         "currency": "JPY",
-        "price": 2468.5,
-        "previousClose": 2631,
-        "change": -162.5,
-        "changePercent": -6.176358798935766,
-        "volume": 14897000,
-        "date": "2026-12-04"
+        "price": 2409.5,
+        "previousClose": 2468.5,
+        "change": -59,
+        "changePercent": -2.390115454729593,
+        "volume": 9517700,
+        "date": "2026-12-07"
       }
     },
     "6770": {
@@ -1607,12 +1607,12 @@
         "symbol": "6770.T",
         "longName": "Alps Alpine Co., Ltd.",
         "currency": "JPY",
-        "price": 1896.5,
-        "previousClose": 1940.5,
-        "change": -44,
-        "changePercent": -2.2674568410203553,
-        "volume": 2291400,
-        "date": "2026-12-04"
+        "price": 1906.5,
+        "previousClose": 1896.5,
+        "change": 10,
+        "changePercent": 0.5272871078302136,
+        "volume": 1312800,
+        "date": "2026-12-07"
       }
     },
     "6841": {
@@ -1620,12 +1620,12 @@
         "symbol": "6841.T",
         "longName": "Yokogawa Electric Corporation",
         "currency": "JPY",
-        "price": 4374,
-        "previousClose": 4426,
-        "change": -52,
-        "changePercent": -1.174875734297334,
-        "volume": 1357400,
-        "date": "2026-12-04"
+        "price": 4389,
+        "previousClose": 4374,
+        "change": 15,
+        "changePercent": 0.3429355281207133,
+        "volume": 865000,
+        "date": "2026-12-07"
       }
     },
     "6857": {
@@ -1633,27 +1633,27 @@
         "symbol": "6857.T",
         "longName": "Advantest Corporation",
         "currency": "JPY",
-        "price": 27950,
-        "previousClose": 29680,
-        "change": -1730,
-        "changePercent": -5.828840970350405,
-        "volume": 26831400,
-        "date": "2026-12-04"
+        "price": 27780,
+        "previousClose": 27950,
+        "change": -170,
+        "changePercent": -0.6082289803220036,
+        "volume": 24488300,
+        "date": "2026-12-07"
       },
-      "current": "アドバンテストは、半導体が正常に動作するかを検査する半導体テストシステムを手掛ける大手メーカーです。SoC（System-on-Chip）やメモリ向けの検査装置を主力とし、製造における多様な試験工程をカバーしています。AIサーバー向けなどの高性能半導体の進化に対応したテストソリューションを展開しています。",
-      "updates": "2026年10月28日、2027年3月期第2四半期累計の連結最終利益が前年同期比2.2倍の3,680億円になったと発表しました。あわせて、通期の連結最終利益予想を従来の6,600億円から7,415億円に上方修正するとともに、中間配当を1株あたり49円とすることを公表しています。"
+      "current": "アドバンテストは、半導体の製造・設計工程で使用される試験装置（テスタ）分野で世界トップクラスのシェアを持つ電子計測機器メーカーです。人工知能（AI）やハイパフォーマンス・コンピューティング（HPC）、自動車向けなど、多様な半導体の品質と信頼性を支えるテストソリューションを展開しています。",
+      "updates": "2026年10月28日に発表した2027年3月期第2四半期累計（2026年4月〜9月）の連結決算では、売上高が前年同期比60.5%増の8,452億円、営業利益が同96.5%増の4,568億円となったことを公表しました。AI関連の需要増などを背景に通期業績予想を上方修正し、売上高1兆8,630億円、営業利益9,670億円を見込むとともに、上限2,800億円の自社株買いの実施も併せて発表しています。"
     },
     "6861": {
       "quote": {
         "symbol": "6861.T",
         "longName": "Keyence Corporation",
         "currency": "JPY",
-        "price": 15400,
-        "previousClose": 15955,
-        "change": -555,
-        "changePercent": -3.478533375117518,
-        "volume": 2323100,
-        "date": "2026-12-04"
+        "price": 15290,
+        "previousClose": 15400,
+        "change": -110,
+        "changePercent": -0.7142857142857143,
+        "volume": 1921300,
+        "date": "2026-12-07"
       }
     },
     "6902": {
@@ -1661,12 +1661,12 @@
         "symbol": "6902.T",
         "longName": "DENSO Corporation",
         "currency": "JPY",
-        "price": 1977,
-        "previousClose": 1978,
-        "change": -1,
-        "changePercent": -0.05055611729019212,
-        "volume": 8578400,
-        "date": "2026-12-04"
+        "price": 1983,
+        "previousClose": 1977,
+        "change": 6,
+        "changePercent": 0.30349013657056145,
+        "volume": 5695000,
+        "date": "2026-12-07"
       }
     },
     "6920": {
@@ -1674,27 +1674,27 @@
         "symbol": "6920.T",
         "longName": "Lasertec Corporation",
         "currency": "JPY",
-        "price": 36940,
-        "previousClose": 39090,
-        "change": -2150,
-        "changePercent": -5.500127909951394,
-        "volume": 7601200,
-        "date": "2026-12-04"
+        "price": 36660,
+        "previousClose": 36940,
+        "change": -280,
+        "changePercent": -0.7579859231185706,
+        "volume": 5831400,
+        "date": "2026-12-07"
       },
-      "current": "レーザーテックは、光応用技術を活用した半導体検査・計測装置の開発および販売を手掛けるファブライト企業です。極紫外線（EUV）用マスク検査装置をはじめ、先端半導体製造プロセス向け装置で高い世界シェアを有しています。製造を協力会社へ委託し研究開発に特化することで、世界大手半導体メーカーを主要顧客とする事業構造を確立しています。",
-      "updates": "同社が2026年10月30日に発表した2027年6月期第1四半期（7〜9月）連結決算は、売上高が前年同期比25.5％減の403億6,900万円、経常利益が同45.8％減の147億1,100万円となりました。一方で、2027年6月期通期の連結業績予想については、売上高2,900億円（前期比25.8％増）、営業利益1,250億円（同18.8％増）の増収増益計画を維持していると公表しています。"
+      "current": "レーザーテックは、最先端のEUV（極端紫外線）露光技術に対応したフォトマスクやマスクブランクスの欠陥検査装置を手がける半導体検査装置メーカーです。製品開発に特化して大規模な自社工場を持たないファブライト体制を採用し、高い収益性を強みとしています。世界の主要な先端半導体メーカーを顧客とし、独自の光応用技術で市場において高いシェアを有しています。",
+      "updates": "同社が公表した2027年6月期第1四半期（2026年7〜9月）連結決算は、売上高が前年同期比25.5％減の403億69百万円、営業利益が同41.0％減の157億69百万円となりました。一方で、通期の売上高2,900億円、営業利益1,250億円の業績予想を据え置き、今期の受注見通しを従来の3,000億〜4,000億円から4,000億〜5,000億円へ引き上げたと発表しています。また、2026年11月にはEUV露光プロセス向けウェハ裏面異物検査装置「BS300」などの新製品を発表しています。"
     },
     "6954": {
       "quote": {
         "symbol": "6954.T",
         "longName": "Fanuc Corporation",
         "currency": "JPY",
-        "price": 5526,
-        "previousClose": 5764,
-        "change": -238,
-        "changePercent": -4.1290770298403885,
-        "volume": 4799300,
-        "date": "2026-12-04"
+        "price": 5510,
+        "previousClose": 5526,
+        "change": -16,
+        "changePercent": -0.2895403546869345,
+        "volume": 4635000,
+        "date": "2026-12-07"
       }
     },
     "6963": {
@@ -1702,12 +1702,12 @@
         "symbol": "6963.T",
         "longName": "ROHM Co., Ltd.",
         "currency": "JPY",
-        "price": 3010,
-        "previousClose": 3188,
-        "change": -178,
-        "changePercent": -5.583437892095358,
-        "volume": 4740000,
-        "date": "2026-12-04"
+        "price": 2921.5,
+        "previousClose": 3010,
+        "change": -88.5,
+        "changePercent": -2.940199335548173,
+        "volume": 4459200,
+        "date": "2026-12-07"
       }
     },
     "6971": {
@@ -1715,12 +1715,12 @@
         "symbol": "6971.T",
         "longName": "Kyocera Corporation",
         "currency": "JPY",
-        "price": 2917,
-        "previousClose": 3003,
-        "change": -86,
-        "changePercent": -2.863802863802864,
-        "volume": 5594200,
-        "date": "2026-12-04"
+        "price": 2889.5,
+        "previousClose": 2917,
+        "change": -27.5,
+        "changePercent": -0.9427494000685636,
+        "volume": 3955600,
+        "date": "2026-12-07"
       }
     },
     "6976": {
@@ -1728,12 +1728,12 @@
         "symbol": "6976.T",
         "longName": "Taiyo Yuden Co., Ltd.",
         "currency": "JPY",
-        "price": 7506,
-        "previousClose": 8073,
-        "change": -567,
-        "changePercent": -7.023411371237458,
-        "volume": 28026700,
-        "date": "2026-12-04"
+        "price": 7375,
+        "previousClose": 7506,
+        "change": -131,
+        "changePercent": -1.7452704503064216,
+        "volume": 22012600,
+        "date": "2026-12-07"
       }
     },
     "6981": {
@@ -1741,12 +1741,12 @@
         "symbol": "6981.T",
         "longName": "Murata Manufacturing Co., Ltd.",
         "currency": "JPY",
-        "price": 5618,
-        "previousClose": 5912,
-        "change": -294,
-        "changePercent": -4.972936400541272,
-        "volume": 26730300,
-        "date": "2026-12-04"
+        "price": 5453,
+        "previousClose": 5618,
+        "change": -165,
+        "changePercent": -2.9369882520469917,
+        "volume": 20410600,
+        "date": "2026-12-07"
       }
     },
     "6988": {
@@ -1754,12 +1754,12 @@
         "symbol": "6988.T",
         "longName": "Nitto Denko Corporation",
         "currency": "JPY",
-        "price": 3718,
-        "previousClose": 3825,
-        "change": -107,
-        "changePercent": -2.7973856209150325,
-        "volume": 3781600,
-        "date": "2026-12-04"
+        "price": 3721,
+        "previousClose": 3718,
+        "change": 3,
+        "changePercent": 0.08068854222700376,
+        "volume": 2416100,
+        "date": "2026-12-07"
       }
     },
     "7004": {
@@ -1768,11 +1768,11 @@
         "longName": "Kanadevia Corporation",
         "currency": "JPY",
         "price": 974,
-        "previousClose": 1012,
-        "change": -38,
-        "changePercent": -3.7549407114624502,
-        "volume": 858400,
-        "date": "2026-12-04"
+        "previousClose": 974,
+        "change": 0,
+        "changePercent": 0,
+        "volume": 778600,
+        "date": "2026-12-07"
       }
     },
     "7011": {
@@ -1780,12 +1780,12 @@
         "symbol": "7011.T",
         "longName": "Mitsubishi Heavy Industries, Ltd.",
         "currency": "JPY",
-        "price": 3037,
-        "previousClose": 3109,
-        "change": -72,
-        "changePercent": -2.3158571888066906,
-        "volume": 20957100,
-        "date": "2026-12-04"
+        "price": 3020,
+        "previousClose": 3037,
+        "change": -17,
+        "changePercent": -0.5597629239380968,
+        "volume": 16402100,
+        "date": "2026-12-07"
       }
     },
     "7012": {
@@ -1793,12 +1793,12 @@
         "symbol": "7012.T",
         "longName": "Kawasaki Heavy Industries, Ltd.",
         "currency": "JPY",
-        "price": 1771.5,
-        "previousClose": 1806,
-        "change": -34.5,
-        "changePercent": -1.910299003322259,
-        "volume": 17399600,
-        "date": "2026-12-04"
+        "price": 1746.5,
+        "previousClose": 1771.5,
+        "change": -25,
+        "changePercent": -1.4112334180073385,
+        "volume": 11211500,
+        "date": "2026-12-07"
       }
     },
     "7013": {
@@ -1806,12 +1806,12 @@
         "symbol": "7013.T",
         "longName": "IHI Corporation",
         "currency": "JPY",
-        "price": 2561,
-        "previousClose": 2609.5,
-        "change": -48.5,
-        "changePercent": -1.8585936003065722,
-        "volume": 8115800,
-        "date": "2026-12-04"
+        "price": 2555,
+        "previousClose": 2561,
+        "change": -6,
+        "changePercent": -0.23428348301444746,
+        "volume": 8839800,
+        "date": "2026-12-07"
       }
     },
     "7186": {
@@ -1819,12 +1819,12 @@
         "symbol": "7186.T",
         "longName": "Yokohama Financial Group, Inc.",
         "currency": "JPY",
-        "price": 1609.5,
-        "previousClose": 1663,
-        "change": -53.5,
-        "changePercent": -3.2170775706554418,
-        "volume": 3493900,
-        "date": "2026-12-04"
+        "price": 1581.5,
+        "previousClose": 1609.5,
+        "change": -28,
+        "changePercent": -1.7396707051879468,
+        "volume": 2863600,
+        "date": "2026-12-07"
       }
     },
     "7201": {
@@ -1832,12 +1832,12 @@
         "symbol": "7201.T",
         "longName": "Nissan Motor Co., Ltd.",
         "currency": "JPY",
-        "price": 241,
-        "previousClose": 252,
-        "change": -11,
-        "changePercent": -4.365079365079365,
-        "volume": 61540900,
-        "date": "2026-12-04"
+        "price": 234.7,
+        "previousClose": 241,
+        "change": -6.300000000000011,
+        "changePercent": -2.614107883817432,
+        "volume": 78241200,
+        "date": "2026-12-07"
       }
     },
     "7202": {
@@ -1845,12 +1845,12 @@
         "symbol": "7202.T",
         "longName": "Isuzu Motors Limited",
         "currency": "JPY",
-        "price": 2058,
-        "previousClose": 2078.5,
-        "change": -20.5,
-        "changePercent": -0.9862881885975463,
-        "volume": 2410500,
-        "date": "2026-12-04"
+        "price": 2074.5,
+        "previousClose": 2058,
+        "change": 16.5,
+        "changePercent": 0.8017492711370262,
+        "volume": 2633800,
+        "date": "2026-12-07"
       }
     },
     "7203": {
@@ -1858,12 +1858,12 @@
         "symbol": "7203.T",
         "longName": "Toyota Motor Corporation",
         "currency": "JPY",
-        "price": 3474,
-        "previousClose": 3447,
-        "change": 27,
-        "changePercent": 0.7832898172323759,
-        "volume": 24488600,
-        "date": "2026-12-04"
+        "price": 3484,
+        "previousClose": 3474,
+        "change": 10,
+        "changePercent": 0.28785261945883706,
+        "volume": 23654400,
+        "date": "2026-12-07"
       }
     },
     "7211": {
@@ -1871,12 +1871,12 @@
         "symbol": "7211.T",
         "longName": "Mitsubishi Motors Corporation",
         "currency": "JPY",
-        "price": 282.3,
-        "previousClose": 286,
-        "change": -3.6999999999999886,
-        "changePercent": -1.2937062937062898,
-        "volume": 11385600,
-        "date": "2026-12-04"
+        "price": 285.5,
+        "previousClose": 282.29998779296875,
+        "change": 3.20001220703125,
+        "changePercent": 1.133550246335134,
+        "volume": 9852700,
+        "date": "2026-12-07"
       }
     },
     "7261": {
@@ -1884,12 +1884,12 @@
         "symbol": "7261.T",
         "longName": "Mazda Motor Corporation",
         "currency": "JPY",
-        "price": 1034.5,
-        "previousClose": 1039,
-        "change": -4.5,
-        "changePercent": -0.43310875842155916,
-        "volume": 8341500,
-        "date": "2026-12-04"
+        "price": 1053,
+        "previousClose": 1034.5,
+        "change": 18.5,
+        "changePercent": 1.7883035282745288,
+        "volume": 7282700,
+        "date": "2026-12-07"
       }
     },
     "7267": {
@@ -1897,12 +1897,12 @@
         "symbol": "7267.T",
         "longName": "Honda Motor Co., Ltd.",
         "currency": "JPY",
-        "price": 1834,
-        "previousClose": 1821,
-        "change": 13,
-        "changePercent": 0.7138934651290499,
-        "volume": 14400600,
-        "date": "2026-12-04"
+        "price": 1875.5,
+        "previousClose": 1834,
+        "change": 41.5,
+        "changePercent": 2.2628135223555073,
+        "volume": 16183300,
+        "date": "2026-12-07"
       }
     },
     "7269": {
@@ -1910,12 +1910,12 @@
         "symbol": "7269.T",
         "longName": "Suzuki Motor Corporation",
         "currency": "JPY",
-        "price": 2137,
-        "previousClose": 2183.5,
-        "change": -46.5,
-        "changePercent": -2.129608426837646,
-        "volume": 10632900,
-        "date": "2026-12-04"
+        "price": 2166,
+        "previousClose": 2137,
+        "change": 29,
+        "changePercent": 1.357042583060365,
+        "volume": 6567300,
+        "date": "2026-12-07"
       }
     },
     "7270": {
@@ -1923,12 +1923,12 @@
         "symbol": "7270.T",
         "longName": "Subaru Corporation",
         "currency": "JPY",
-        "price": 2799,
-        "previousClose": 2798.5,
-        "change": 0.5,
-        "changePercent": 0.017866714311238163,
-        "volume": 4256300,
-        "date": "2026-12-04"
+        "price": 2844.5,
+        "previousClose": 2799,
+        "change": 45.5,
+        "changePercent": 1.6255805644873171,
+        "volume": 3884000,
+        "date": "2026-12-07"
       }
     },
     "7272": {
@@ -1936,12 +1936,12 @@
         "symbol": "7272.T",
         "longName": "Yamaha Motor Co., Ltd.",
         "currency": "JPY",
-        "price": 1816,
-        "previousClose": 1844.5,
-        "change": -28.5,
-        "changePercent": -1.5451341827053402,
-        "volume": 3958400,
-        "date": "2026-12-04"
+        "price": 1821,
+        "previousClose": 1816,
+        "change": 5,
+        "changePercent": 0.27533039647577096,
+        "volume": 3702500,
+        "date": "2026-12-07"
       }
     },
     "7453": {
@@ -1949,12 +1949,12 @@
         "symbol": "7453.T",
         "longName": "Ryohin Keikaku Co., Ltd.",
         "currency": "JPY",
-        "price": 4699,
-        "previousClose": 4712,
-        "change": -13,
-        "changePercent": -0.2758913412563667,
-        "volume": 4102100,
-        "date": "2026-12-04"
+        "price": 4646,
+        "previousClose": 4699,
+        "change": -53,
+        "changePercent": -1.1278995530964036,
+        "volume": 2235500,
+        "date": "2026-12-07"
       }
     },
     "7532": {
@@ -1962,12 +1962,12 @@
         "symbol": "7532.T",
         "longName": "Pan Pacific International Holdings Corporation",
         "currency": "JPY",
-        "price": 792.4,
-        "previousClose": 794,
-        "change": -1.6000000000000227,
-        "changePercent": -0.20151133501259733,
-        "volume": 9537300,
-        "date": "2026-12-04"
+        "price": 781.6,
+        "previousClose": 792.4000244140625,
+        "change": -10.800024414062477,
+        "changePercent": -1.3629510450922206,
+        "volume": 11271000,
+        "date": "2026-12-07"
       }
     },
     "7731": {
@@ -1975,12 +1975,12 @@
         "symbol": "7731.T",
         "longName": "Nikon Corporation",
         "currency": "JPY",
-        "price": 1605,
-        "previousClose": 1642,
-        "change": -37,
-        "changePercent": -2.253349573690621,
-        "volume": 2729000,
-        "date": "2026-12-04"
+        "price": 1587,
+        "previousClose": 1605,
+        "change": -18,
+        "changePercent": -1.1214953271028036,
+        "volume": 1874700,
+        "date": "2026-12-07"
       }
     },
     "7733": {
@@ -1988,12 +1988,12 @@
         "symbol": "7733.T",
         "longName": "Olympus Corporation",
         "currency": "JPY",
-        "price": 2001,
-        "previousClose": 2004,
-        "change": -3,
-        "changePercent": -0.14970059880239522,
-        "volume": 3897300,
-        "date": "2026-12-04"
+        "price": 2011,
+        "previousClose": 2001,
+        "change": 10,
+        "changePercent": 0.49975012493753124,
+        "volume": 4245400,
+        "date": "2026-12-07"
       }
     },
     "7735": {
@@ -2001,12 +2001,12 @@
         "symbol": "7735.T",
         "longName": "SCREEN Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 7718,
-        "previousClose": 8399,
-        "change": -681,
-        "changePercent": -8.108108108108109,
-        "volume": 2998500,
-        "date": "2026-12-04"
+        "price": 7555,
+        "previousClose": 7718,
+        "change": -163,
+        "changePercent": -2.1119461000259134,
+        "volume": 3165900,
+        "date": "2026-12-07"
       }
     },
     "7741": {
@@ -2014,12 +2014,12 @@
         "symbol": "7741.T",
         "longName": "HOYA Corporation",
         "currency": "JPY",
-        "price": 25515,
-        "previousClose": 25830,
-        "change": -315,
-        "changePercent": -1.2195121951219512,
-        "volume": 888100,
-        "date": "2026-12-04"
+        "price": 25520,
+        "previousClose": 25515,
+        "change": 5,
+        "changePercent": 0.01959631589261219,
+        "volume": 712700,
+        "date": "2026-12-07"
       }
     },
     "7751": {
@@ -2027,12 +2027,12 @@
         "symbol": "7751.T",
         "longName": "Canon Inc.",
         "currency": "JPY",
-        "price": 5092,
-        "previousClose": 5079,
-        "change": 13,
-        "changePercent": 0.2559558968300847,
-        "volume": 3583300,
-        "date": "2026-12-04"
+        "price": 5100,
+        "previousClose": 5092,
+        "change": 8,
+        "changePercent": 0.15710919088766695,
+        "volume": 3508700,
+        "date": "2026-12-07"
       }
     },
     "7752": {
@@ -2040,12 +2040,12 @@
         "symbol": "7752.T",
         "longName": "Ricoh Company, Ltd.",
         "currency": "JPY",
-        "price": 1637.5,
-        "previousClose": 1647.5,
-        "change": -10,
-        "changePercent": -0.6069802731411229,
-        "volume": 1770400,
-        "date": "2026-12-04"
+        "price": 1636,
+        "previousClose": 1637.5,
+        "change": -1.5,
+        "changePercent": -0.0916030534351145,
+        "volume": 1416200,
+        "date": "2026-12-07"
       }
     },
     "7832": {
@@ -2053,12 +2053,12 @@
         "symbol": "7832.T",
         "longName": "BANDAI NAMCO Holdings Inc.",
         "currency": "JPY",
-        "price": 7135,
-        "previousClose": 7228,
-        "change": -93,
-        "changePercent": -1.2866629773104594,
-        "volume": 4078800,
-        "date": "2026-12-04"
+        "price": 7131,
+        "previousClose": 7135,
+        "change": -4,
+        "changePercent": -0.05606166783461808,
+        "volume": 2165300,
+        "date": "2026-12-07"
       }
     },
     "7911": {
@@ -2066,12 +2066,12 @@
         "symbol": "7911.T",
         "longName": "TOPPAN Holdings Inc.",
         "currency": "JPY",
-        "price": 1840,
-        "previousClose": 1939.5,
-        "change": -99.5,
-        "changePercent": -5.130188192833204,
-        "volume": 4587700,
-        "date": "2026-12-04"
+        "price": 1832.5,
+        "previousClose": 1840,
+        "change": -7.5,
+        "changePercent": -0.4076086956521739,
+        "volume": 3216700,
+        "date": "2026-12-07"
       }
     },
     "7912": {
@@ -2079,12 +2079,12 @@
         "symbol": "7912.T",
         "longName": "Dai Nippon Printing Co., Ltd.",
         "currency": "JPY",
-        "price": 2606,
-        "previousClose": 2642,
-        "change": -36,
-        "changePercent": -1.3626040878122634,
-        "volume": 2143500,
-        "date": "2026-12-04"
+        "price": 2563.5,
+        "previousClose": 2606,
+        "change": -42.5,
+        "changePercent": -1.6308518802762855,
+        "volume": 1754300,
+        "date": "2026-12-07"
       }
     },
     "7951": {
@@ -2092,12 +2092,12 @@
         "symbol": "7951.T",
         "longName": "Yamaha Corporation",
         "currency": "JPY",
-        "price": 1334.5,
-        "previousClose": 1318.5,
-        "change": 16,
-        "changePercent": 1.2135001896094046,
-        "volume": 2554400,
-        "date": "2026-12-04"
+        "price": 1340,
+        "previousClose": 1334.5,
+        "change": 5.5,
+        "changePercent": 0.4121393780442113,
+        "volume": 1432900,
+        "date": "2026-12-07"
       }
     },
     "7974": {
@@ -2105,12 +2105,12 @@
         "symbol": "7974.T",
         "longName": "Nintendo Co., Ltd.",
         "currency": "JPY",
-        "price": 8641,
-        "previousClose": 8544,
-        "change": 97,
-        "changePercent": 1.1352996254681649,
-        "volume": 13984600,
-        "date": "2026-12-04"
+        "price": 8489,
+        "previousClose": 8641,
+        "change": -152,
+        "changePercent": -1.7590556648536049,
+        "volume": 8711200,
+        "date": "2026-12-07"
       }
     },
     "8001": {
@@ -2118,12 +2118,12 @@
         "symbol": "8001.T",
         "longName": "ITOCHU Corporation",
         "currency": "JPY",
-        "price": 2356,
-        "previousClose": 2360.5,
-        "change": -4.5,
-        "changePercent": -0.19063757678457952,
-        "volume": 11100200,
-        "date": "2026-12-04"
+        "price": 2328,
+        "previousClose": 2356,
+        "change": -28,
+        "changePercent": -1.1884550084889642,
+        "volume": 11146700,
+        "date": "2026-12-07"
       }
     },
     "8002": {
@@ -2131,12 +2131,12 @@
         "symbol": "8002.T",
         "longName": "Marubeni Corporation",
         "currency": "JPY",
-        "price": 4781,
-        "previousClose": 4838,
-        "change": -57,
-        "changePercent": -1.1781727986771393,
-        "volume": 3452600,
-        "date": "2026-12-04"
+        "price": 4730,
+        "previousClose": 4781,
+        "change": -51,
+        "changePercent": -1.0667224430035558,
+        "volume": 3077900,
+        "date": "2026-12-07"
       }
     },
     "8015": {
@@ -2144,12 +2144,12 @@
         "symbol": "8015.T",
         "longName": "Toyota Tsusho Corporation",
         "currency": "JPY",
-        "price": 6300,
-        "previousClose": 6520,
-        "change": -220,
-        "changePercent": -3.374233128834356,
-        "volume": 2019800,
-        "date": "2026-12-04"
+        "price": 6229,
+        "previousClose": 6300,
+        "change": -71,
+        "changePercent": -1.126984126984127,
+        "volume": 1485000,
+        "date": "2026-12-07"
       }
     },
     "8031": {
@@ -2157,12 +2157,12 @@
         "symbol": "8031.T",
         "longName": "Mitsui & Co., Ltd.",
         "currency": "JPY",
-        "price": 4770,
-        "previousClose": 4795,
-        "change": -25,
-        "changePercent": -0.5213764337851928,
-        "volume": 7287800,
-        "date": "2026-12-04"
+        "price": 4704,
+        "previousClose": 4770,
+        "change": -66,
+        "changePercent": -1.3836477987421385,
+        "volume": 6025900,
+        "date": "2026-12-07"
       }
     },
     "8035": {
@@ -2170,27 +2170,27 @@
         "symbol": "8035.T",
         "longName": "Tokyo Electron Limited",
         "currency": "JPY",
-        "price": 8536,
-        "previousClose": 9170,
-        "change": -634,
-        "changePercent": -6.913849509269357,
-        "volume": 31794100,
-        "date": "2026-12-04"
+        "price": 8335,
+        "previousClose": 8536,
+        "change": -201,
+        "changePercent": -2.354732895970009,
+        "volume": 21527900,
+        "date": "2026-12-07"
       },
-      "current": "東京エレクトロンは、半導体製造プロセスにおける塗布・現像装置やエッチング装置などを手がける国内大手の半導体製造装置メーカーです。最先端のロジック・ファウンドリやメモリ分野の技術需要に応え、製品の供給から保守・改造までのフィールドソリューション事業をグローバルに展開しています。",
-      "updates": "同社は2026年10月30日に2027年3月期第2四半期決算を発表し、通期連結業績予想の開示とともに自己株式の取得枠設定を公表しました。また、2026年11月24日にはTSMC社から「2026 TSMC Excellent Performance Award」を受賞したと発表しています。"
+      "current": "東京エレクトロンは、コータ/デベロッパやエッチング装置などの半導体製造装置を手掛ける大手メーカーです。生成AI向けサーバーをはじめとする最先端半導体需要に対応し、ロジック・ファウンドリや先進メモリ分野向けに各種装置を展開しています。",
+      "updates": "同社は、2026年10月30日に公表した2027年3月期第2四半期連結決算において、売上高が前年同期比41.3％増の1兆6,674億5,500万円、中間純利益が同56.0％増の3,769億2,900万円となったことを発表しています。あわせて同日、自己株式の取得枠設定や中間配当の実施を決定したと公表しました。また、2026年11月にはTSMC社から「2026 TSMC Excellent Performance Award」を受賞したことを発表しています。"
     },
     "8053": {
       "quote": {
         "symbol": "8053.T",
         "longName": "Sumitomo Corporation",
         "currency": "JPY",
-        "price": 1648,
-        "previousClose": 1687,
-        "change": -39,
-        "changePercent": -2.311796087729698,
-        "volume": 8295500,
-        "date": "2026-12-04"
+        "price": 1628,
+        "previousClose": 1648,
+        "change": -20,
+        "changePercent": -1.2135922330097086,
+        "volume": 8024800,
+        "date": "2026-12-07"
       }
     },
     "8058": {
@@ -2198,12 +2198,12 @@
         "symbol": "8058.T",
         "longName": "Mitsubishi Corporation",
         "currency": "JPY",
-        "price": 5335,
-        "previousClose": 5422,
-        "change": -87,
-        "changePercent": -1.6045739579490963,
-        "volume": 9453000,
-        "date": "2026-12-04"
+        "price": 5340,
+        "previousClose": 5335,
+        "change": 5,
+        "changePercent": 0.09372071227741331,
+        "volume": 7259300,
+        "date": "2026-12-07"
       }
     },
     "8233": {
@@ -2211,12 +2211,12 @@
         "symbol": "8233.T",
         "longName": "Takashimaya Company, Limited",
         "currency": "JPY",
-        "price": 2093,
-        "previousClose": 2144.5,
-        "change": -51.5,
-        "changePercent": -2.40149218932152,
-        "volume": 1534400,
-        "date": "2026-12-04"
+        "price": 2057,
+        "previousClose": 2093,
+        "change": -36,
+        "changePercent": -1.720019111323459,
+        "volume": 1270900,
+        "date": "2026-12-07"
       }
     },
     "8252": {
@@ -2224,12 +2224,12 @@
         "symbol": "8252.T",
         "longName": "Marui Group Co., Ltd.",
         "currency": "JPY",
-        "price": 2790.5,
-        "previousClose": 2831.5,
-        "change": -41,
-        "changePercent": -1.4479957619636235,
-        "volume": 1334900,
-        "date": "2026-12-04"
+        "price": 2795,
+        "previousClose": 2790.5,
+        "change": 4.5,
+        "changePercent": 0.1612614226841068,
+        "volume": 648400,
+        "date": "2026-12-07"
       }
     },
     "8253": {
@@ -2237,12 +2237,12 @@
         "symbol": "8253.T",
         "longName": "Credit Saison Co., Ltd.",
         "currency": "JPY",
-        "price": 4714,
-        "previousClose": 4783,
-        "change": -69,
-        "changePercent": -1.4426092410620948,
-        "volume": 840200,
-        "date": "2026-12-04"
+        "price": 4651,
+        "previousClose": 4714,
+        "change": -63,
+        "changePercent": -1.336444633008061,
+        "volume": 664000,
+        "date": "2026-12-07"
       }
     },
     "8267": {
@@ -2250,12 +2250,12 @@
         "symbol": "8267.T",
         "longName": "Aeon Co., Ltd.",
         "currency": "JPY",
-        "price": 1170,
-        "previousClose": 1173,
-        "change": -3,
-        "changePercent": -0.2557544757033248,
-        "volume": 10471400,
-        "date": "2026-12-04"
+        "price": 1141,
+        "previousClose": 1170,
+        "change": -29,
+        "changePercent": -2.4786324786324787,
+        "volume": 12209100,
+        "date": "2026-12-07"
       }
     },
     "8304": {
@@ -2263,12 +2263,12 @@
         "symbol": "8304.T",
         "longName": "Aozora Bank, Ltd.",
         "currency": "JPY",
-        "price": 2897.5,
-        "previousClose": 2971,
-        "change": -73.5,
-        "changePercent": -2.4739145069000337,
-        "volume": 1391600,
-        "date": "2026-12-04"
+        "price": 2930.5,
+        "previousClose": 2897.5,
+        "change": 33,
+        "changePercent": 1.1389128559102675,
+        "volume": 1084200,
+        "date": "2026-12-07"
       }
     },
     "8306": {
@@ -2276,12 +2276,12 @@
         "symbol": "8306.T",
         "longName": "Mitsubishi UFJ Financial Group, Inc.",
         "currency": "JPY",
-        "price": 3271,
-        "previousClose": 3354,
-        "change": -83,
-        "changePercent": -2.4746571258199164,
-        "volume": 34151600,
-        "date": "2026-12-04"
+        "price": 3228,
+        "previousClose": 3271,
+        "change": -43,
+        "changePercent": -1.3145826964231122,
+        "volume": 25439400,
+        "date": "2026-12-07"
       }
     },
     "8308": {
@@ -2289,12 +2289,12 @@
         "symbol": "8308.T",
         "longName": "Resona Holdings, Inc.",
         "currency": "JPY",
-        "price": 2094,
-        "previousClose": 2152.5,
-        "change": -58.5,
-        "changePercent": -2.7177700348432055,
-        "volume": 8132000,
-        "date": "2026-12-04"
+        "price": 2069,
+        "previousClose": 2094,
+        "change": -25,
+        "changePercent": -1.1938872970391594,
+        "volume": 7693500,
+        "date": "2026-12-07"
       }
     },
     "8309": {
@@ -2302,12 +2302,12 @@
         "symbol": "8309.T",
         "longName": "Sumitomo Mitsui Trust Group, Inc.",
         "currency": "JPY",
-        "price": 1686.5,
-        "previousClose": 1742,
-        "change": -55.5,
-        "changePercent": -3.1859931113662454,
-        "volume": 12021900,
-        "date": "2026-12-04"
+        "price": 1661.5,
+        "previousClose": 1686.5,
+        "change": -25,
+        "changePercent": -1.4823599169878445,
+        "volume": 10317800,
+        "date": "2026-12-07"
       }
     },
     "8316": {
@@ -2315,12 +2315,12 @@
         "symbol": "8316.T",
         "longName": "Sumitomo Mitsui Financial Group, Inc.",
         "currency": "JPY",
-        "price": 3125,
-        "previousClose": 3205,
-        "change": -80,
-        "changePercent": -2.49609984399376,
-        "volume": 21074500,
-        "date": "2026-12-04"
+        "price": 3074,
+        "previousClose": 3125,
+        "change": -51,
+        "changePercent": -1.6320000000000001,
+        "volume": 17535500,
+        "date": "2026-12-07"
       }
     },
     "8331": {
@@ -2328,12 +2328,12 @@
         "symbol": "8331.T",
         "longName": "The Chiba Bank, Ltd.",
         "currency": "JPY",
-        "price": 2389,
-        "previousClose": 2497,
-        "change": -108,
-        "changePercent": -4.325190228273929,
-        "volume": 2267000,
-        "date": "2026-12-04"
+        "price": 2362.5,
+        "previousClose": 2389,
+        "change": -26.5,
+        "changePercent": -1.1092507325240686,
+        "volume": 1687100,
+        "date": "2026-12-07"
       }
     },
     "8354": {
@@ -2341,12 +2341,12 @@
         "symbol": "8354.T",
         "longName": "Fukuoka Financial Group, Inc.",
         "currency": "JPY",
-        "price": 6529,
-        "previousClose": 6729,
-        "change": -200,
-        "changePercent": -2.972209838014564,
-        "volume": 729400,
-        "date": "2026-12-04"
+        "price": 6403,
+        "previousClose": 6529,
+        "change": -126,
+        "changePercent": -1.929851432072293,
+        "volume": 634600,
+        "date": "2026-12-07"
       }
     },
     "8411": {
@@ -2354,12 +2354,12 @@
         "symbol": "8411.T",
         "longName": "Mizuho Financial Group, Inc.",
         "currency": "JPY",
-        "price": 8000,
-        "previousClose": 8264,
-        "change": -264,
-        "changePercent": -3.1945788964181996,
-        "volume": 9315500,
-        "date": "2026-12-04"
+        "price": 7755,
+        "previousClose": 8000,
+        "change": -245,
+        "changePercent": -3.0625,
+        "volume": 8561100,
+        "date": "2026-12-07"
       }
     },
     "8591": {
@@ -2367,12 +2367,12 @@
         "symbol": "8591.T",
         "longName": "ORIX Corporation",
         "currency": "JPY",
-        "price": 5458,
-        "previousClose": 5614,
-        "change": -156,
-        "changePercent": -2.778767367296046,
-        "volume": 4235200,
-        "date": "2026-12-04"
+        "price": 5398,
+        "previousClose": 5458,
+        "change": -60,
+        "changePercent": -1.0993037742762917,
+        "volume": 3264700,
+        "date": "2026-12-07"
       }
     },
     "8601": {
@@ -2380,12 +2380,12 @@
         "symbol": "8601.T",
         "longName": "Daiwa Securities Group Inc.",
         "currency": "JPY",
-        "price": 1703.5,
-        "previousClose": 1771.5,
-        "change": -68,
-        "changePercent": -3.8385548969799608,
-        "volume": 5482300,
-        "date": "2026-12-04"
+        "price": 1690.5,
+        "previousClose": 1703.5,
+        "change": -13,
+        "changePercent": -0.7631347226298797,
+        "volume": 4545700,
+        "date": "2026-12-07"
       }
     },
     "8604": {
@@ -2393,12 +2393,12 @@
         "symbol": "8604.T",
         "longName": "Nomura Holdings, Inc.",
         "currency": "JPY",
-        "price": 1424.5,
-        "previousClose": 1472.5,
-        "change": -48,
-        "changePercent": -3.259762308998302,
-        "volume": 8677000,
-        "date": "2026-12-04"
+        "price": 1399,
+        "previousClose": 1424.5,
+        "change": -25.5,
+        "changePercent": -1.7901017901017902,
+        "volume": 9185600,
+        "date": "2026-12-07"
       }
     },
     "8630": {
@@ -2406,12 +2406,12 @@
         "symbol": "8630.T",
         "longName": "Sompo Holdings, Inc.",
         "currency": "JPY",
-        "price": 7367,
-        "previousClose": 7238,
-        "change": 129,
-        "changePercent": 1.782260292898591,
-        "volume": 2905100,
-        "date": "2026-12-04"
+        "price": 7299,
+        "previousClose": 7367,
+        "change": -68,
+        "changePercent": -0.9230351567802362,
+        "volume": 2090200,
+        "date": "2026-12-07"
       }
     },
     "8697": {
@@ -2419,12 +2419,12 @@
         "symbol": "8697.T",
         "longName": "Japan Exchange Group, Inc.",
         "currency": "JPY",
-        "price": 2256.5,
-        "previousClose": 2297.5,
-        "change": -41,
-        "changePercent": -1.7845484221980414,
-        "volume": 3627400,
-        "date": "2026-12-04"
+        "price": 2232,
+        "previousClose": 2256.5,
+        "change": -24.5,
+        "changePercent": -1.0857522712164855,
+        "volume": 2265400,
+        "date": "2026-12-07"
       }
     },
     "8725": {
@@ -2432,12 +2432,12 @@
         "symbol": "8725.T",
         "longName": "MS&AD Insurance Group Holdings, Inc.",
         "currency": "JPY",
-        "price": 5454,
-        "previousClose": 5430,
-        "change": 24,
-        "changePercent": 0.44198895027624313,
-        "volume": 7554900,
-        "date": "2026-12-04"
+        "price": 5394,
+        "previousClose": 5454,
+        "change": -60,
+        "changePercent": -1.1001100110011002,
+        "volume": 4130600,
+        "date": "2026-12-07"
       }
     },
     "8750": {
@@ -2445,12 +2445,12 @@
         "symbol": "8750.T",
         "longName": "Daiichi Life Group, Inc.",
         "currency": "JPY",
-        "price": 1816,
-        "previousClose": 1855.5,
-        "change": -39.5,
-        "changePercent": -2.1288062516841824,
-        "volume": 6670700,
-        "date": "2026-12-04"
+        "price": 1802,
+        "previousClose": 1816,
+        "change": -14,
+        "changePercent": -0.7709251101321586,
+        "volume": 6929600,
+        "date": "2026-12-07"
       }
     },
     "8766": {
@@ -2458,12 +2458,12 @@
         "symbol": "8766.T",
         "longName": "Tokio Marine Holdings, Inc.",
         "currency": "JPY",
-        "price": 605.1,
-        "previousClose": 604.9000244140625,
-        "change": 0.19997558593752274,
-        "changePercent": 0.03305927886698789,
-        "volume": 93371700,
-        "date": "2026-12-04"
+        "price": 595.5,
+        "previousClose": 605.0999755859375,
+        "change": -9.5999755859375,
+        "changePercent": -1.586510654977558,
+        "volume": 75936000,
+        "date": "2026-12-07"
       }
     },
     "8795": {
@@ -2471,12 +2471,12 @@
         "symbol": "8795.T",
         "longName": "T&D Holdings, Inc.",
         "currency": "JPY",
-        "price": 4901,
-        "previousClose": 5085,
-        "change": -184,
-        "changePercent": -3.618485742379548,
-        "volume": 1490100,
-        "date": "2026-12-04"
+        "price": 4851,
+        "previousClose": 4901,
+        "change": -50,
+        "changePercent": -1.0201999591920017,
+        "volume": 1072900,
+        "date": "2026-12-07"
       }
     },
     "8801": {
@@ -2484,12 +2484,12 @@
         "symbol": "8801.T",
         "longName": "Mitsui Fudosan Co., Ltd.",
         "currency": "JPY",
-        "price": 1503.5,
-        "previousClose": 1522.5,
-        "change": -19,
-        "changePercent": -1.2479474548440066,
-        "volume": 9349400,
-        "date": "2026-12-04"
+        "price": 1515,
+        "previousClose": 1503.5,
+        "change": 11.5,
+        "changePercent": 0.7648819421350184,
+        "volume": 9763300,
+        "date": "2026-12-07"
       }
     },
     "8802": {
@@ -2497,12 +2497,12 @@
         "symbol": "8802.T",
         "longName": "Mitsubishi Estate Co., Ltd.",
         "currency": "JPY",
-        "price": 3983,
-        "previousClose": 4072,
-        "change": -89,
-        "changePercent": -2.18565815324165,
-        "volume": 4480800,
-        "date": "2026-12-04"
+        "price": 4003,
+        "previousClose": 3983,
+        "change": 20,
+        "changePercent": 0.5021340697966357,
+        "volume": 4599500,
+        "date": "2026-12-07"
       }
     },
     "8804": {
@@ -2510,12 +2510,12 @@
         "symbol": "8804.T",
         "longName": "Tokyo Tatemono Co., Ltd.",
         "currency": "JPY",
-        "price": 3292,
-        "previousClose": 3335,
-        "change": -43,
-        "changePercent": -1.2893553223388305,
-        "volume": 917600,
-        "date": "2026-12-04"
+        "price": 3324,
+        "previousClose": 3292,
+        "change": 32,
+        "changePercent": 0.9720534629404617,
+        "volume": 964200,
+        "date": "2026-12-07"
       }
     },
     "8830": {
@@ -2523,12 +2523,12 @@
         "symbol": "8830.T",
         "longName": "Sumitomo Realty & Development Co., Ltd.",
         "currency": "JPY",
-        "price": 3455,
-        "previousClose": 3534,
-        "change": -79,
-        "changePercent": -2.2354272778720996,
-        "volume": 3155100,
-        "date": "2026-12-04"
+        "price": 3500,
+        "previousClose": 3455,
+        "change": 45,
+        "changePercent": 1.3024602026049203,
+        "volume": 2460200,
+        "date": "2026-12-07"
       }
     },
     "9001": {
@@ -2536,12 +2536,12 @@
         "symbol": "9001.T",
         "longName": "Tobu Railway Co., Ltd.",
         "currency": "JPY",
-        "price": 2840.5,
-        "previousClose": 2867,
-        "change": -26.5,
-        "changePercent": -0.9243111266131846,
-        "volume": 914700,
-        "date": "2026-12-04"
+        "price": 2826,
+        "previousClose": 2840.5,
+        "change": -14.5,
+        "changePercent": -0.5104735081851787,
+        "volume": 578700,
+        "date": "2026-12-07"
       }
     },
     "9005": {
@@ -2549,12 +2549,12 @@
         "symbol": "9005.T",
         "longName": "Tokyu Corporation",
         "currency": "JPY",
-        "price": 1548.5,
-        "previousClose": 1538,
-        "change": 10.5,
-        "changePercent": 0.6827048114434331,
-        "volume": 2727000,
-        "date": "2026-12-04"
+        "price": 1525.5,
+        "previousClose": 1548.5,
+        "change": -23,
+        "changePercent": -1.4853083629318695,
+        "volume": 2454200,
+        "date": "2026-12-07"
       }
     },
     "9007": {
@@ -2562,12 +2562,12 @@
         "symbol": "9007.T",
         "longName": "Odakyu Electric Railway Co., Ltd.",
         "currency": "JPY",
-        "price": 1772,
-        "previousClose": 1750,
-        "change": 22,
-        "changePercent": 1.2571428571428571,
-        "volume": 1755500,
-        "date": "2026-12-04"
+        "price": 1756.5,
+        "previousClose": 1772,
+        "change": -15.5,
+        "changePercent": -0.8747178329571106,
+        "volume": 1328700,
+        "date": "2026-12-07"
       }
     },
     "9008": {
@@ -2575,12 +2575,12 @@
         "symbol": "9008.T",
         "longName": "Keio Corporation",
         "currency": "JPY",
-        "price": 729.2,
-        "previousClose": 719.2000122070312,
-        "change": 9.999987792968795,
-        "changePercent": 1.3904320944435922,
-        "volume": 4189700,
-        "date": "2026-12-04"
+        "price": 731,
+        "previousClose": 729.2000122070312,
+        "change": 1.79998779296875,
+        "changePercent": 0.24684418031217825,
+        "volume": 3896400,
+        "date": "2026-12-07"
       }
     },
     "9009": {
@@ -2588,12 +2588,12 @@
         "symbol": "9009.T",
         "longName": "Keisei Electric Railway Co., Ltd.",
         "currency": "JPY",
-        "price": 1616.5,
-        "previousClose": 1623.5,
-        "change": -7,
-        "changePercent": -0.4311672312904219,
-        "volume": 2381700,
-        "date": "2026-12-04"
+        "price": 1615,
+        "previousClose": 1616.5,
+        "change": -1.5,
+        "changePercent": -0.09279307145066501,
+        "volume": 1780900,
+        "date": "2026-12-07"
       }
     },
     "9020": {
@@ -2601,12 +2601,12 @@
         "symbol": "9020.T",
         "longName": "East Japan Railway Company",
         "currency": "JPY",
-        "price": 3981,
-        "previousClose": 3974,
-        "change": 7,
-        "changePercent": 0.17614494212380472,
-        "volume": 3205900,
-        "date": "2026-12-04"
+        "price": 3945,
+        "previousClose": 3981,
+        "change": -36,
+        "changePercent": -0.9042954031650339,
+        "volume": 3329600,
+        "date": "2026-12-07"
       }
     },
     "9021": {
@@ -2614,12 +2614,12 @@
         "symbol": "9021.T",
         "longName": "West Japan Railway Company",
         "currency": "JPY",
-        "price": 3192,
-        "previousClose": 3207,
-        "change": -15,
-        "changePercent": -0.4677268475210477,
-        "volume": 5518900,
-        "date": "2026-12-04"
+        "price": 3185,
+        "previousClose": 3192,
+        "change": -7,
+        "changePercent": -0.21929824561403508,
+        "volume": 3160000,
+        "date": "2026-12-07"
       }
     },
     "9022": {
@@ -2627,12 +2627,12 @@
         "symbol": "9022.T",
         "longName": "Central Japan Railway Company",
         "currency": "JPY",
-        "price": 4391,
-        "previousClose": 4390,
-        "change": 1,
-        "changePercent": 0.022779043280182234,
-        "volume": 2851400,
-        "date": "2026-12-04"
+        "price": 4396,
+        "previousClose": 4391,
+        "change": 5,
+        "changePercent": 0.11386927806877704,
+        "volume": 2283700,
+        "date": "2026-12-07"
       }
     },
     "9064": {
@@ -2640,12 +2640,12 @@
         "symbol": "9064.T",
         "longName": "Yamato Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 2360,
-        "previousClose": 2302,
-        "change": 58,
-        "changePercent": 2.519548218940052,
-        "volume": 1450000,
-        "date": "2026-12-04"
+        "price": 2340.5,
+        "previousClose": 2360,
+        "change": -19.5,
+        "changePercent": -0.826271186440678,
+        "volume": 1651400,
+        "date": "2026-12-07"
       }
     },
     "9101": {
@@ -2653,12 +2653,12 @@
         "symbol": "9101.T",
         "longName": "Nippon Yusen Kabushiki Kaisha",
         "currency": "JPY",
-        "price": 6923,
-        "previousClose": 6985,
-        "change": -62,
-        "changePercent": -0.8876163206871868,
-        "volume": 2330000,
-        "date": "2026-12-04"
+        "price": 6929,
+        "previousClose": 6923,
+        "change": 6,
+        "changePercent": 0.08666762964032933,
+        "volume": 1990600,
+        "date": "2026-12-07"
       }
     },
     "9104": {
@@ -2666,12 +2666,12 @@
         "symbol": "9104.T",
         "longName": "Mitsui O.S.K. Lines, Ltd.",
         "currency": "JPY",
-        "price": 6898,
-        "previousClose": 6980,
-        "change": -82,
-        "changePercent": -1.174785100286533,
-        "volume": 2217800,
-        "date": "2026-12-04"
+        "price": 6896,
+        "previousClose": 6898,
+        "change": -2,
+        "changePercent": -0.028993911278631487,
+        "volume": 1858100,
+        "date": "2026-12-07"
       }
     },
     "9107": {
@@ -2679,12 +2679,12 @@
         "symbol": "9107.T",
         "longName": "Kawasaki Kisen Kaisha, Ltd.",
         "currency": "JPY",
-        "price": 3261,
-        "previousClose": 3281,
-        "change": -20,
-        "changePercent": -0.609570252971655,
-        "volume": 3061900,
-        "date": "2026-12-04"
+        "price": 3251,
+        "previousClose": 3261,
+        "change": -10,
+        "changePercent": -0.306654400490647,
+        "volume": 1914200,
+        "date": "2026-12-07"
       }
     },
     "9147": {
@@ -2692,12 +2692,12 @@
         "symbol": "9147.T",
         "longName": "Nippon Express Holdings, Inc.",
         "currency": "JPY",
-        "price": 5915,
-        "previousClose": 5983,
-        "change": -68,
-        "changePercent": -1.1365535684439245,
-        "volume": 873800,
-        "date": "2026-12-04"
+        "price": 5961,
+        "previousClose": 5915,
+        "change": 46,
+        "changePercent": 0.7776838546069315,
+        "volume": 694700,
+        "date": "2026-12-07"
       }
     },
     "9201": {
@@ -2705,12 +2705,12 @@
         "symbol": "9201.T",
         "longName": "Japan Airlines Co., Ltd.",
         "currency": "JPY",
-        "price": 3525,
-        "previousClose": 3520,
-        "change": 5,
-        "changePercent": 0.14204545454545456,
-        "volume": 1429400,
-        "date": "2026-12-04"
+        "price": 3588,
+        "previousClose": 3525,
+        "change": 63,
+        "changePercent": 1.7872340425531916,
+        "volume": 2007100,
+        "date": "2026-12-07"
       }
     },
     "9202": {
@@ -2718,12 +2718,12 @@
         "symbol": "9202.T",
         "longName": "ANA Holdings Inc.",
         "currency": "JPY",
-        "price": 3252,
-        "previousClose": 3249,
-        "change": 3,
-        "changePercent": 0.09233610341643582,
-        "volume": 2374200,
-        "date": "2026-12-04"
+        "price": 3313,
+        "previousClose": 3252,
+        "change": 61,
+        "changePercent": 1.8757687576875768,
+        "volume": 3364800,
+        "date": "2026-12-07"
       }
     },
     "9432": {
@@ -2731,12 +2731,12 @@
         "symbol": "9432.T",
         "longName": "NTT, Inc.",
         "currency": "JPY",
-        "price": 173.5,
-        "previousClose": 169.60000610351562,
-        "change": 3.899993896484375,
-        "changePercent": 2.299524620361162,
-        "volume": 251443900,
-        "date": "2026-12-04"
+        "price": 173.2,
+        "previousClose": 173.5,
+        "change": -0.30000000000001137,
+        "changePercent": -0.17291066282421405,
+        "volume": 180840100,
+        "date": "2026-12-07"
       }
     },
     "9433": {
@@ -2744,12 +2744,12 @@
         "symbol": "9433.T",
         "longName": "KDDI Corporation",
         "currency": "JPY",
-        "price": 2802,
-        "previousClose": 2818.5,
-        "change": -16.5,
-        "changePercent": -0.5854177754124534,
-        "volume": 11124500,
-        "date": "2026-12-04"
+        "price": 2843.5,
+        "previousClose": 2802,
+        "change": 41.5,
+        "changePercent": 1.4810849393290506,
+        "volume": 9105200,
+        "date": "2026-12-07"
       }
     },
     "9434": {
@@ -2758,11 +2758,11 @@
         "longName": "SoftBank Corp.",
         "currency": "JPY",
         "price": 240.8,
-        "previousClose": 237.6999969482422,
-        "change": 3.100003051757824,
-        "changePercent": 1.3041662143701382,
-        "volume": 75273000,
-        "date": "2026-12-04"
+        "previousClose": 240.8000030517578,
+        "change": -0.0000030517578011313162,
+        "changePercent": -0.0000012673412634780442,
+        "volume": 62484900,
+        "date": "2026-12-07"
       }
     },
     "9501": {
@@ -2770,12 +2770,12 @@
         "symbol": "9501.T",
         "longName": "Tokyo Electric Power Company Holdings, Incorporated",
         "currency": "JPY",
-        "price": 421.8,
-        "previousClose": 453.5,
-        "change": -31.69999999999999,
-        "changePercent": -6.990077177508266,
-        "volume": 38460400,
-        "date": "2026-12-04"
+        "price": 415.2,
+        "previousClose": 421.79998779296875,
+        "change": -6.599987792968761,
+        "changePercent": -1.5647197686046923,
+        "volume": 30611600,
+        "date": "2026-12-07"
       }
     },
     "9502": {
@@ -2783,12 +2783,12 @@
         "symbol": "9502.T",
         "longName": "Chubu Electric Power Company, Incorporated",
         "currency": "JPY",
-        "price": 2537.5,
-        "previousClose": 2575.5,
-        "change": -38,
-        "changePercent": -1.4754416618132402,
-        "volume": 3343200,
-        "date": "2026-12-04"
+        "price": 2525,
+        "previousClose": 2537.5,
+        "change": -12.5,
+        "changePercent": -0.49261083743842365,
+        "volume": 3298700,
+        "date": "2026-12-07"
       }
     },
     "9503": {
@@ -2796,12 +2796,12 @@
         "symbol": "9503.T",
         "longName": "The Kansai Electric Power Company, Incorporated",
         "currency": "JPY",
-        "price": 2734,
-        "previousClose": 2761.5,
-        "change": -27.5,
-        "changePercent": -0.9958355965960529,
-        "volume": 2314700,
-        "date": "2026-12-04"
+        "price": 2698,
+        "previousClose": 2734,
+        "change": -36,
+        "changePercent": -1.3167520117044622,
+        "volume": 2182500,
+        "date": "2026-12-07"
       }
     },
     "9531": {
@@ -2809,12 +2809,12 @@
         "symbol": "9531.T",
         "longName": "Tokyo Gas Co.,Ltd.",
         "currency": "JPY",
-        "price": 7234,
-        "previousClose": 7262,
-        "change": -28,
-        "changePercent": -0.38556871385293306,
-        "volume": 1286600,
-        "date": "2026-12-04"
+        "price": 7198,
+        "previousClose": 7234,
+        "change": -36,
+        "changePercent": -0.4976499861763893,
+        "volume": 933800,
+        "date": "2026-12-07"
       }
     },
     "9532": {
@@ -2822,12 +2822,12 @@
         "symbol": "9532.T",
         "longName": "Osaka Gas Co., Ltd.",
         "currency": "JPY",
-        "price": 6244,
-        "previousClose": 6243,
-        "change": 1,
-        "changePercent": 0.016017940092904054,
-        "volume": 1058600,
-        "date": "2026-12-04"
+        "price": 6223,
+        "previousClose": 6244,
+        "change": -21,
+        "changePercent": -0.336322869955157,
+        "volume": 925200,
+        "date": "2026-12-07"
       }
     },
     "9602": {
@@ -2835,12 +2835,12 @@
         "symbol": "9602.T",
         "longName": "Toho Co., Ltd.",
         "currency": "JPY",
-        "price": 1920,
-        "previousClose": 1896.5,
-        "change": 23.5,
-        "changePercent": 1.2391247034010018,
-        "volume": 3984500,
-        "date": "2026-12-04"
+        "price": 1867.5,
+        "previousClose": 1920,
+        "change": -52.5,
+        "changePercent": -2.734375,
+        "volume": 5510500,
+        "date": "2026-12-07"
       }
     },
     "9735": {
@@ -2848,12 +2848,12 @@
         "symbol": "9735.T",
         "longName": "SECOM CO., LTD.",
         "currency": "JPY",
-        "price": 7787,
-        "previousClose": 7707,
-        "change": 80,
-        "changePercent": 1.0380173867912288,
-        "volume": 1643400,
-        "date": "2026-12-04"
+        "price": 7795,
+        "previousClose": 7787,
+        "change": 8,
+        "changePercent": 0.10273532811095416,
+        "volume": 1677600,
+        "date": "2026-12-07"
       }
     },
     "9766": {
@@ -2861,12 +2861,12 @@
         "symbol": "9766.T",
         "longName": "Konami Group Corporation",
         "currency": "JPY",
-        "price": 30900,
-        "previousClose": 30470,
-        "change": 430,
-        "changePercent": 1.4112241549064655,
-        "volume": 1052500,
-        "date": "2026-12-04"
+        "price": 31430,
+        "previousClose": 30900,
+        "change": 530,
+        "changePercent": 1.715210355987055,
+        "volume": 648400,
+        "date": "2026-12-07"
       }
     },
     "9843": {
@@ -2874,12 +2874,12 @@
         "symbol": "9843.T",
         "longName": "Nitori Holdings Co., Ltd.",
         "currency": "JPY",
-        "price": 3647,
-        "previousClose": 3674,
-        "change": -27,
-        "changePercent": -0.7348938486663037,
-        "volume": 2821900,
-        "date": "2026-12-04"
+        "price": 3578,
+        "previousClose": 3647,
+        "change": -69,
+        "changePercent": -1.891965999451604,
+        "volume": 1878700,
+        "date": "2026-12-07"
       }
     },
     "9983": {
@@ -2887,12 +2887,12 @@
         "symbol": "9983.T",
         "longName": "Fast Retailing Co., Ltd.",
         "currency": "JPY",
-        "price": 78890,
-        "previousClose": 79000,
-        "change": -110,
-        "changePercent": -0.13924050632911392,
-        "volume": 1745800,
-        "date": "2026-12-04"
+        "price": 79500,
+        "previousClose": 78890,
+        "change": 610,
+        "changePercent": 0.7732285460768158,
+        "volume": 919400,
+        "date": "2026-12-07"
       }
     },
     "9984": {
@@ -2900,43 +2900,44 @@
         "symbol": "9984.T",
         "longName": "SoftBank Group Corp.",
         "currency": "JPY",
-        "price": 3169,
-        "previousClose": 3409,
-        "change": -240,
-        "changePercent": -7.0401877383396885,
-        "volume": 217015400,
-        "date": "2026-12-04"
+        "price": 3127,
+        "previousClose": 3169,
+        "change": -42,
+        "changePercent": -1.3253392237298833,
+        "volume": 71917800,
+        "date": "2026-12-07"
       },
-      "current": "ソフトバンクグループは、AIをはじめとする先端テクノロジー企業への投資を軸とする戦略的投資持株会社です。ソフトバンク・ビジョン・ファンドやArmなどの傘下・関連企業を通じてグローバルに投資事業を展開し、AIインフラやフィジカルAIなどを重点領域に掲げています。",
-      "updates": "同社は、OpenAIへの追加出資の実行や、ABBのロボティクス事業の買収に関する経過などを公表しています。また、2026年11月に決算を発表したほか、社債の発行や剰余金の中間配当実施を公表しています。"
+      "current": "ソフトバンクグループは、国内外のIT・AI関連企業や通信事業者などに投資を展開する投資持株会社です。傘下に通信子会社のソフトバンクや半導体設計大手のアームなどを保有し、世界的な技術分野への投資ポートフォリオを構築しています。",
+      "updates": "同社は2026年11月10日に2027年3月期第2四半期累計（4〜9月）の連結決算（IFRS）を発表しました。売上高は前年同期比13.3％増の4兆2,350億円となった一方、親会社の所有者に帰属する当期損益は7,680億円の赤字となりました。また、2026年12月2日には「株主通信」を発行したことを公表しています。"
     },
     "285A": {
       "quote": {
         "symbol": "285A.T",
         "longName": "Kioxia Holdings Corporation",
         "currency": "JPY",
-        "price": 9743,
-        "previousClose": 10370,
-        "change": -627,
-        "changePercent": -6.046287367405979,
-        "volume": 209515700,
-        "date": "2026-12-04"
+        "price": 10140,
+        "previousClose": 9743,
+        "change": 397,
+        "changePercent": 4.0747203120188855,
+        "volume": 163483200,
+        "date": "2026-12-07"
       },
-      "current": "キオクシアホールディングスは、NAND型フラッシュメモリおよびSSD（ソリッドステートドライブ）の開発・製造・販売を手がける半導体メーカーです。データセンターやAI向けサーバー、スマートフォン、パソコンなどの広範な分野にストレージ製品を提供しています。",
-      "updates": "同社は2026年12月、取得総数上限4億株（総額2兆2,000億円）の自己株式の取得計画とともに、米国預託株式（ADS）の新規公開計画に関する資料を提出したことを発表しました。また同年11月には、AIシステム向けSSD「KIOXIA GP2シリーズ」の開発や、NVIDIAとのコラボレーションによる実証実験の開始などを公表しています。"
+      "current": "キオクシアホールディングスは、NAND型フラッシュメモリやSSD（ソリッドステートドライブ）などの研究開発・製造・販売を手がける半導体メモリー専業の大手企業です。データセンターやスマートフォン、AI関連システム向けなど、多角的な記憶媒体ソリューションを提供しています。",
+      "updates": "2026年12月4日、発行済株式総数の25.0％に当たる4億株、総額2兆2,000億円を上限とする自己株式取得枠の設定を発表しました。あわせて、米国預託株式（ADS）の米国内での新規公開に向け、Form F-1登録届出書ドラフトの提出を行ったと公表しています。また同年11月には、NVIDIAとの連携によるAI向け実証実験の開始や、新規SSD製品の開発などを公表しています。"
     },
     "543A": {
       "quote": {
         "symbol": "543A.T",
         "longName": "Hino Motors Ltd.",
         "currency": "JPY",
-        "price": 273,
-        "previousClose": 275,
-        "change": -2,
-        "changePercent": -0.7272727272727273,
-        "volume": 21763100,
-        "date": "2026-12-04"
+        "price": 276,
+        "previousClose": 273,
+        "change": 3,
+        "changePercent": 1.098901098901099,
+        "volume": 19017100,
+        "date": "2026-12-07"
       }
     }
-  }
+  },
+  "notesGeneratedAt": "2026-12-07T16:02:33.185+09:00"
 }
